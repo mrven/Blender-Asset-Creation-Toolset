@@ -143,6 +143,18 @@ class VIEW3D_PT_act_import_export_tools_panel(bpy.types.Panel):
 				row.label(text=" Custom Properties")
 				row.prop(act, "export_custom_props")
 
+				row = box.row(align=True)
+				row.label(text=" All Actions")
+				row.prop(act, "export_all_actions")
+
+				row = box.row(align=True)
+				row.label(text=" NLA Strips")
+				row.prop(act, "export_nla_strips")
+
+				row = box.row(align=True)
+				row.label(text=" Force Start/End Keying")
+				row.prop(act, "export_force_start_end_keying")
+
 			if act.export_format == "OBJ":
 				row = box.row(align=True)
 				row.label(text=" Separate By Mats")

@@ -79,6 +79,9 @@ class ACTAddonProps(bpy.types.PropertyGroup):
 	export_tangent_space: BoolProperty(name="", description="Tangent Space")
 	export_smoothing: EnumProperty(name="", items=EXPORT_SMOOTHING_ITEMS)
 	export_custom_props: BoolProperty(name="", description="Custom Props", default=True)
+	export_all_actions: BoolProperty(name="All Actions", description="Export all compatible actions; disable to export only the active action", default=True)
+	export_nla_strips: BoolProperty(name="NLA Strips", description="Export each NLA strip as a separate animation", default=True)
+	export_force_start_end_keying: BoolProperty(name="Force Start/End Keying", description="Force keyframes at the start and end of the exported animation range", default=True)
 	# Export FBX Target Engine
 	export_target_engine: EnumProperty(name="", items=EXPORT_TARGET_ENGINE_ITEMS)
 	export_combine_meshes: BoolProperty(description="Combine Meshes before Export")

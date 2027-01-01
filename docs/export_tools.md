@@ -71,3 +71,14 @@ This algorithm rotate geometry for each object 90 degrees by X Axis for correct 
 FBX custom properties are exported only when **Custom Export Options** is enabled and **Custom Props** is on. With Custom Export Options disabled, ACT matches Blender's default and excludes custom properties, avoiding unintended metadata and reducing export size and overhead.
 
 **Apply Rotation** and **Apply Scale** intentionally bake object transforms into exported geometry. This requires additional mesh processing and can make FBX export slower or files larger than Blender's default export, which leaves local transforms on the objects. This behavior is retained for consistent import transforms in the target engine.
+
+### Animation Export Options
+
+FBX **Custom Export Options** includes the corresponding Blender animation controls. Their default values preserve the previous ACT behavior: **All Actions**, **NLA Strips** and **Force Start/End Keying** are enabled.
+
+* **Active action only:** disable **All Actions** and **NLA Strips**.
+* **All actions without NLA duplicates:** enable **All Actions** and disable **NLA Strips**.
+* **NLA strips only:** disable **All Actions**, enable **NLA Strips** and clear the armature's active action before export.
+* **Without forced keys:** disable **Force Start/End Keying** to avoid adding animation channels and keys that are not needed by the asset.
+
+Default values for these options are available in **Preferences > Add-ons > ACT > Default Settings > Export Tools** when Custom Export Options is enabled.

@@ -29,6 +29,9 @@ class ExportSettings:
 	export_tangent_space: bool
 	export_smoothing: str
 	export_custom_props: bool
+	export_all_actions: bool
+	export_nla_strips: bool
+	export_force_start_end_keying: bool
 	export_only_deform_bones: bool
 	export_add_leaf_bones: bool
 	export_vc_color_space: str

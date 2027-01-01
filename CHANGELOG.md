@@ -5,6 +5,7 @@
 ### New
 
 * [Export Tools] By Parent export now includes supported descendants when only the parent is selected, then restores the original selection. The optional Export Full Hierarchy setting (off by default) also exports the complete hierarchy from any selected member, without duplicating shared roots. (#45)
+* [Export Tools][FBX] Add All Actions, NLA Strips and Force Start/End Keying controls to Custom Export Options. Supports active-action and NLA-only export without duplicate takes; previous values remain the defaults. (#46, #16)
 
 ### Changed
 

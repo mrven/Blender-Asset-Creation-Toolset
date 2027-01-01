@@ -1,5 +1,13 @@
 # ACT: Game Asset Creation Toolset Changelog
 
+## ACT 2027.2.0
+
+### New
+
+### Changed
+
+### Fix
+
 ## ACT 2027.1.0
 
 ### New

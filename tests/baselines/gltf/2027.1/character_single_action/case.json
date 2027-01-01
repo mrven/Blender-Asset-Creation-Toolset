@@ -1,0 +1,6937 @@
+{
+  "case_id": "character_single_action",
+  "files": [
+    {
+      "path": "CharacterRig.glb",
+      "sha256": "b3e78295e7369772a006972fcbfbeb9daeba288eae50d77db091b6bbbb1bf57f",
+      "size": 6416,
+      "snapshot": {
+        "actions": [
+          {
+            "fcurves": [
+              {
+                "array_index": 0,
+                "data_path": "pose.bones[\"Root\"].location",
+                "group": "Root",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      0.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 1,
+                "data_path": "pose.bones[\"Root\"].location",
+                "group": "Root",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      0.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 2,
+                "data_path": "pose.bones[\"Root\"].location",
+                "group": "Root",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      0.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 0,
+                "data_path": "pose.bones[\"Root\"].rotation_quaternion",
+                "group": "Root",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      1.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      1.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 1,
+                "data_path": "pose.bones[\"Root\"].rotation_quaternion",
+                "group": "Root",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      0.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 2,
+                "data_path": "pose.bones[\"Root\"].rotation_quaternion",
+                "group": "Root",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      0.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 3,
+                "data_path": "pose.bones[\"Root\"].rotation_quaternion",
+                "group": "Root",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      0.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 0,
+                "data_path": "pose.bones[\"Root\"].scale",
+                "group": "Root",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      1.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      1.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 1,
+                "data_path": "pose.bones[\"Root\"].scale",
+                "group": "Root",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      1.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      1.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 2,
+                "data_path": "pose.bones[\"Root\"].scale",
+                "group": "Root",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      1.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      1.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 0,
+                "data_path": "pose.bones[\"Tip\"].location",
+                "group": "Tip",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      0.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 1,
+                "data_path": "pose.bones[\"Tip\"].location",
+                "group": "Tip",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      0.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 2,
+                "data_path": "pose.bones[\"Tip\"].location",
+                "group": "Tip",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      0.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      0.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 0,
+                "data_path": "pose.bones[\"Tip\"].rotation_quaternion",
+                "group": "Tip",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      0.666667,
+                      1.0
+                    ],
+                    "handle_right": [
+                      1.333333,
+                      1.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      2.0,
+                      0.999999
+                    ],
+                    "handle_left": [
+                      1.666667,
+                      1.0
+                    ],
+                    "handle_right": [
+                      2.333333,
+                      0.999999
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      3.0,
+                      0.999991
+                    ],
+                    "handle_left": [
+                      2.666667,
+                      0.999997
+                    ],
+                    "handle_right": [
+                      3.333333,
+                      0.999986
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      4.0,
+                      0.999958
+                    ],
+                    "handle_left": [
+                      3.666667,
+                      0.999976
+                    ],
+                    "handle_right": [
+                      4.333333,
+                      0.99994
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      5.0,
+                      0.999875
+                    ],
+                    "handle_left": [
+                      4.666667,
+                      0.999914
+                    ],
+                    "handle_right": [
+                      5.333333,
+                      0.999835
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      6.0,
+                      0.999709
+                    ],
+                    "handle_left": [
+                      5.666667,
+                      0.999782
+                    ],
+                    "handle_right": [
+                      6.333333,
+                      0.999637
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      7.0,
+                      0.999428
+                    ],
+                    "handle_left": [
+                      6.666667,
+                      0.999545
+                    ],
+                    "handle_right": [
+                      7.333333,
+                      0.999311
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      8.0,
+                      0.998997
+                    ],
+                    "handle_left": [
+                      7.666667,
+                      0.999169
+                    ],
+                    "handle_right": [
+                      8.333333,
+                      0.998824
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      9.0,
+                      0.998381
+                    ],
+                    "handle_left": [
+                      8.666667,
+                      0.998621
+                    ],
+                    "handle_right": [
+                      9.333333,
+                      0.998142
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      10.0,
+                      0.997551
+                    ],
+                    "handle_left": [
+                      9.666667,
+                      0.997867
+                    ],
+                    "handle_right": [
+                      10.333333,
+                      0.997236
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      11.0,
+                      0.996482
+                    ],
+                    "handle_left": [
+                      10.666667,
+                      0.996881
+                    ],
+                    "handle_right": [
+                      11.333333,
+                      0.996083
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      12.0,
+                      0.995153
+                    ],
+                    "handle_left": [
+                      11.666667,
+                      0.995641
+                    ],
+                    "handle_right": [
+                      12.333333,
+                      0.994665
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      13.0,
+                      0.993553
+                    ],
+                    "handle_left": [
+                      12.666667,
+                      0.994132
+                    ],
+                    "handle_right": [
+                      13.333333,
+                      0.992974
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      14.0,
+                      0.991678
+                    ],
+                    "handle_left": [
+                      13.666667,
+                      0.992348
+                    ],
+                    "handle_right": [
+                      14.333333,
+                      0.991007
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      15.0,
+                      0.989532
+                    ],
+                    "handle_left": [
+                      14.666667,
+                      0.990291
+                    ],
+                    "handle_right": [
+                      15.333333,
+                      0.988773
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      16.0,
+                      0.987129
+                    ],
+                    "handle_left": [
+                      15.666667,
+                      0.987971
+                    ],
+                    "handle_right": [
+                      16.333334,
+                      0.986288
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      17.0,
+                      0.984494
+                    ],
+                    "handle_left": [
+                      16.666666,
+                      0.985408
+                    ],
+                    "handle_right": [
+                      17.333334,
+                      0.98358
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      18.0,
+                      0.981659
+                    ],
+                    "handle_left": [
+                      17.666666,
+                      0.982633
+                    ],
+                    "handle_right": [
+                      18.333334,
+                      0.980685
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      19.0,
+                      0.978665
+                    ],
+                    "handle_left": [
+                      18.666666,
+                      0.979684
+                    ],
+                    "handle_right": [
+                      19.333334,
+                      0.977646
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      20.0,
+                      0.975563
+                    ],
+                    "handle_left": [
+                      19.666666,
+                      0.976609
+                    ],
+                    "handle_right": [
+                      20.333334,
+                      0.974518
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      21.0,
+                      0.972412
+                    ],
+                    "handle_left": [
+                      20.666666,
+                      0.973463
+                    ],
+                    "handle_right": [
+                      21.333334,
+                      0.97136
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      22.0,
+                      0.969276
+                    ],
+                    "handle_left": [
+                      21.666666,
+                      0.970311
+                    ],
+                    "handle_right": [
+                      22.333334,
+                      0.968241
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      23.0,
+                      0.966226
+                    ],
+                    "handle_left": [
+                      22.666666,
+                      0.96722
+                    ],
+                    "handle_right": [
+                      23.333334,
+                      0.965232
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      24.0,
+                      0.963338
+                    ],
+                    "handle_left": [
+                      23.666666,
+                      0.964265
+                    ],
+                    "handle_right": [
+                      24.333334,
+                      0.96241
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      25.0,
+                      0.960688
+                    ],
+                    "handle_left": [
+                      24.666666,
+                      0.961523
+                    ],
+                    "handle_right": [
+                      25.333334,
+                      0.959854
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      26.0,
+                      0.958357
+                    ],
+                    "handle_left": [
+                      25.666666,
+                      0.959072
+                    ],
+                    "handle_right": [
+                      26.333334,
+                      0.957642
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      27.0,
+                      0.956422
+                    ],
+                    "handle_left": [
+                      26.666666,
+                      0.956993
+                    ],
+                    "handle_right": [
+                      27.333334,
+                      0.955852
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      28.0,
+                      0.954959
+                    ],
+                    "handle_left": [
+                      27.666666,
+                      0.95536
+                    ],
+                    "handle_right": [
+                      28.333334,
+                      0.954558
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      29.0,
+                      0.954036
+                    ],
+                    "handle_left": [
+                      28.666666,
+                      0.954247
+                    ],
+                    "handle_right": [
+                      29.333334,
+                      0.953826
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.953717
+                    ],
+                    "handle_left": [
+                      29.666666,
+                      0.953717
+                    ],
+                    "handle_right": [
+                      30.333334,
+                      0.953717
+                    ],
+                    "interpolation": "LINEAR"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 1,
+                "data_path": "pose.bones[\"Tip\"].rotation_quaternion",
+                "group": "Tip",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      0.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      1.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      2.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      1.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      2.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      3.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      2.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      3.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      4.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      3.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      4.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      5.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      4.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      5.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      6.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      5.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      6.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      7.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      6.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      7.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      8.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      7.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      8.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      9.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      9.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      10.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      9.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      11.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      10.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      11.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      12.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      11.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      12.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      13.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      12.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      13.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      14.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      13.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      14.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      15.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      14.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      15.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      16.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      15.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      16.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      17.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      16.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      17.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      18.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      17.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      18.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      19.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      18.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      19.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      20.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      19.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      20.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      21.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      21.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      22.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      21.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      22.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      23.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      22.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      23.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      24.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      23.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      24.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      25.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      24.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      25.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      26.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      25.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      26.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      27.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      26.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      27.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      28.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      27.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      28.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      29.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      28.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      29.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      29.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      30.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 2,
+                "data_path": "pose.bones[\"Tip\"].rotation_quaternion",
+                "group": "Tip",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      0.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      1.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      2.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      1.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      2.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      3.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      2.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      3.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      4.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      3.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      4.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      5.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      4.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      5.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      6.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      5.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      6.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      7.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      6.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      7.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      8.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      7.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      8.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      9.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      8.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      9.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      10.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      9.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      10.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      11.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      10.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      11.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      12.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      11.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      12.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      13.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      12.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      13.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      14.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      13.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      14.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      15.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      14.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      15.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      16.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      15.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      16.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      17.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      16.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      17.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      18.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      17.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      18.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      19.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      18.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      19.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      20.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      19.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      20.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      21.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      20.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      21.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      22.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      21.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      22.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      23.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      22.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      23.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      24.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      23.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      24.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      25.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      24.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      25.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      26.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      25.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      26.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      27.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      26.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      27.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      28.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      27.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      28.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      29.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      28.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      29.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      29.666666,
+                      0.0
+                    ],
+                    "handle_right": [
+                      30.333334,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 3,
+                "data_path": "pose.bones[\"Tip\"].rotation_quaternion",
+                "group": "Tip",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      0.0
+                    ],
+                    "handle_left": [
+                      0.666667,
+                      0.0
+                    ],
+                    "handle_right": [
+                      1.333333,
+                      0.0
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      2.0,
+                      0.001064
+                    ],
+                    "handle_left": [
+                      1.666667,
+                      0.000363
+                    ],
+                    "handle_right": [
+                      2.333333,
+                      0.001766
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      3.0,
+                      0.004158
+                    ],
+                    "handle_left": [
+                      2.666667,
+                      0.002805
+                    ],
+                    "handle_right": [
+                      3.333333,
+                      0.00551
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      4.0,
+                      0.009129
+                    ],
+                    "handle_left": [
+                      3.666667,
+                      0.007176
+                    ],
+                    "handle_right": [
+                      4.333333,
+                      0.011083
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      5.0,
+                      0.015829
+                    ],
+                    "handle_left": [
+                      4.666667,
+                      0.013325
+                    ],
+                    "handle_right": [
+                      5.333333,
+                      0.018333
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      6.0,
+                      0.024105
+                    ],
+                    "handle_left": [
+                      5.666667,
+                      0.0211
+                    ],
+                    "handle_right": [
+                      6.333333,
+                      0.02711
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      7.0,
+                      0.033807
+                    ],
+                    "handle_left": [
+                      6.666667,
+                      0.030352
+                    ],
+                    "handle_right": [
+                      7.333333,
+                      0.037261
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      8.0,
+                      0.044781
+                    ],
+                    "handle_left": [
+                      7.666667,
+                      0.040928
+                    ],
+                    "handle_right": [
+                      8.333333,
+                      0.048634
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      9.0,
+                      0.056876
+                    ],
+                    "handle_left": [
+                      8.666667,
+                      0.052674
+                    ],
+                    "handle_right": [
+                      9.333333,
+                      0.061077
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      10.0,
+                      0.069936
+                    ],
+                    "handle_left": [
+                      9.666667,
+                      0.065439
+                    ],
+                    "handle_right": [
+                      10.333333,
+                      0.074433
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      11.0,
+                      0.083808
+                    ],
+                    "handle_left": [
+                      10.666667,
+                      0.079066
+                    ],
+                    "handle_right": [
+                      11.333333,
+                      0.08855
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      12.0,
+                      0.098337
+                    ],
+                    "handle_left": [
+                      11.666667,
+                      0.093402
+                    ],
+                    "handle_right": [
+                      12.333333,
+                      0.103272
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      13.0,
+                      0.113368
+                    ],
+                    "handle_left": [
+                      12.666667,
+                      0.108291
+                    ],
+                    "handle_right": [
+                      13.333333,
+                      0.118444
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      14.0,
+                      0.128745
+                    ],
+                    "handle_left": [
+                      13.666667,
+                      0.123579
+                    ],
+                    "handle_right": [
+                      14.333333,
+                      0.133912
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      15.0,
+                      0.144315
+                    ],
+                    "handle_left": [
+                      14.666667,
+                      0.13911
+                    ],
+                    "handle_right": [
+                      15.333333,
+                      0.149519
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      16.0,
+                      0.159923
+                    ],
+                    "handle_left": [
+                      15.666667,
+                      0.154731
+                    ],
+                    "handle_right": [
+                      16.333334,
+                      0.165115
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      17.0,
+                      0.175417
+                    ],
+                    "handle_left": [
+                      16.666666,
+                      0.170288
+                    ],
+                    "handle_right": [
+                      17.333334,
+                      0.180546
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      18.0,
+                      0.190646
+                    ],
+                    "handle_left": [
+                      17.666666,
+                      0.185631
+                    ],
+                    "handle_right": [
+                      18.333334,
+                      0.195662
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      19.0,
+                      0.205462
+                    ],
+                    "handle_left": [
+                      18.666666,
+                      0.200609
+                    ],
+                    "handle_right": [
+                      19.333334,
+                      0.210316
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      20.0,
+                      0.219719
+                    ],
+                    "handle_left": [
+                      19.666666,
+                      0.215076
+                    ],
+                    "handle_right": [
+                      20.333334,
+                      0.224361
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      21.0,
+                      0.23327
+                    ],
+                    "handle_left": [
+                      20.666666,
+                      0.228886
+                    ],
+                    "handle_right": [
+                      21.333334,
+                      0.237654
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      22.0,
+                      0.245976
+                    ],
+                    "handle_left": [
+                      21.666666,
+                      0.241897
+                    ],
+                    "handle_right": [
+                      22.333334,
+                      0.250055
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      23.0,
+                      0.257696
+                    ],
+                    "handle_left": [
+                      22.666666,
+                      0.253969
+                    ],
+                    "handle_right": [
+                      23.333334,
+                      0.261422
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      24.0,
+                      0.268292
+                    ],
+                    "handle_left": [
+                      23.666666,
+                      0.264962
+                    ],
+                    "handle_right": [
+                      24.333334,
+                      0.271622
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      25.0,
+                      0.277629
+                    ],
+                    "handle_left": [
+                      24.666666,
+                      0.274741
+                    ],
+                    "handle_right": [
+                      25.333334,
+                      0.280516
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      26.0,
+                      0.285572
+                    ],
+                    "handle_left": [
+                      25.666666,
+                      0.283172
+                    ],
+                    "handle_right": [
+                      26.333334,
+                      0.287972
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      27.0,
+                      0.291986
+                    ],
+                    "handle_left": [
+                      26.666666,
+                      0.290118
+                    ],
+                    "handle_right": [
+                      27.333334,
+                      0.293855
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      28.0,
+                      0.296738
+                    ],
+                    "handle_left": [
+                      27.666666,
+                      0.295446
+                    ],
+                    "handle_right": [
+                      28.333334,
+                      0.29803
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      29.0,
+                      0.29969
+                    ],
+                    "handle_left": [
+                      28.666666,
+                      0.299021
+                    ],
+                    "handle_right": [
+                      29.333334,
+                      0.300359
+                    ],
+                    "interpolation": "LINEAR"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      0.300706
+                    ],
+                    "handle_left": [
+                      29.666666,
+                      0.300706
+                    ],
+                    "handle_right": [
+                      30.333334,
+                      0.300706
+                    ],
+                    "interpolation": "LINEAR"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 0,
+                "data_path": "pose.bones[\"Tip\"].scale",
+                "group": "Tip",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      1.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      1.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 1,
+                "data_path": "pose.bones[\"Tip\"].scale",
+                "group": "Tip",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      1.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      1.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              },
+              {
+                "array_index": 2,
+                "data_path": "pose.bones[\"Tip\"].scale",
+                "group": "Tip",
+                "keys": [
+                  {
+                    "co": [
+                      1.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      -8.666667,
+                      1.0
+                    ],
+                    "handle_right": [
+                      10.666667,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  },
+                  {
+                    "co": [
+                      30.0,
+                      1.0
+                    ],
+                    "handle_left": [
+                      20.333332,
+                      1.0
+                    ],
+                    "handle_right": [
+                      39.666668,
+                      1.0
+                    ],
+                    "interpolation": "CONSTANT"
+                  }
+                ],
+                "mute": false
+              }
+            ],
+            "frame_range": [
+              1.0,
+              30.0
+            ],
+            "name": "Idle",
+            "slots": [
+              {
+                "identifier": "OBCharacterRig",
+                "target_id_type": "OBJECT"
+              }
+            ],
+            "use_fake_user": false
+          }
+        ],
+        "fps": 24,
+        "frame": 1,
+        "frame_end": 250,
+        "frame_start": 1,
+        "objects": [
+          {
+            "animation": null,
+            "custom_properties": {},
+            "matrix_local": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "matrix_parent_inverse": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "matrix_world": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "mesh": {
+              "custom_normals": [
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "custom_properties": {},
+              "data_name": "Character_Geometry",
+              "loops": [
+                1,
+                10,
+                7,
+                1,
+                7,
+                4,
+                21,
+                24,
+                27,
+                21,
+                27,
+                30,
+                0,
+                3,
+                14,
+                0,
+                14,
+                12,
+                5,
+                8,
+                17,
+                5,
+                17,
+                15,
+                6,
+                9,
+                18,
+                6,
+                18,
+                16,
+                11,
+                2,
+                13,
+                11,
+                13,
+                19,
+                12,
+                14,
+                23,
+                12,
+                23,
+                20,
+                15,
+                17,
+                28,
+                15,
+                28,
+                25,
+                16,
+                18,
+                29,
+                16,
+                29,
+                26,
+                19,
+                13,
+                22,
+                19,
+                22,
+                31
+              ],
+              "materials": [
+                "CharacterMaterial"
+              ],
+              "polygons": [
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    1,
+                    10,
+                    7
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    1,
+                    7,
+                    4
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    21,
+                    24,
+                    27
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    21,
+                    27,
+                    30
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    0,
+                    3,
+                    14
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    0,
+                    14,
+                    12
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    5,
+                    8,
+                    17
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    5,
+                    17,
+                    15
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    6,
+                    9,
+                    18
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    6,
+                    18,
+                    16
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    11,
+                    2,
+                    13
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    11,
+                    13,
+                    19
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    12,
+                    14,
+                    23
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    12,
+                    23,
+                    20
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    15,
+                    17,
+                    28
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    15,
+                    28,
+                    25
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    16,
+                    18,
+                    29
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    16,
+                    29,
+                    26
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    19,
+                    13,
+                    22
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    19,
+                    22,
+                    31
+                  ]
+                }
+              ],
+              "shape_keys": null,
+              "uv_layers": [],
+              "vertex_weights": [
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 0.5
+                  },
+                  {
+                    "group": "Tip",
+                    "weight": 0.5
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 0.5
+                  },
+                  {
+                    "group": "Tip",
+                    "weight": 0.5
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 0.5
+                  },
+                  {
+                    "group": "Tip",
+                    "weight": 0.5
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 0.5
+                  },
+                  {
+                    "group": "Tip",
+                    "weight": 0.5
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 0.5
+                  },
+                  {
+                    "group": "Tip",
+                    "weight": 0.5
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 0.5
+                  },
+                  {
+                    "group": "Tip",
+                    "weight": 0.5
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 0.5
+                  },
+                  {
+                    "group": "Tip",
+                    "weight": 0.5
+                  }
+                ],
+                [
+                  {
+                    "group": "Root",
+                    "weight": 0.5
+                  },
+                  {
+                    "group": "Tip",
+                    "weight": 0.5
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ],
+                [
+                  {
+                    "group": "Tip",
+                    "weight": 1.0
+                  }
+                ]
+              ],
+              "vertices": [
+                [
+                  -0.4,
+                  -0.3,
+                  0.0
+                ],
+                [
+                  -0.4,
+                  -0.3,
+                  0.0
+                ],
+                [
+                  -0.4,
+                  -0.3,
+                  0.0
+                ],
+                [
+                  0.4,
+                  -0.3,
+                  0.0
+                ],
+                [
+                  0.4,
+                  -0.3,
+                  0.0
+                ],
+                [
+                  0.4,
+                  -0.3,
+                  0.0
+                ],
+                [
+                  0.4,
+                  0.3,
+                  0.0
+                ],
+                [
+                  0.4,
+                  0.3,
+                  0.0
+                ],
+                [
+                  0.4,
+                  0.3,
+                  0.0
+                ],
+                [
+                  -0.4,
+                  0.3,
+                  0.0
+                ],
+                [
+                  -0.4,
+                  0.3,
+                  0.0
+                ],
+                [
+                  -0.4,
+                  0.3,
+                  0.0
+                ],
+                [
+                  -0.4,
+                  -0.3,
+                  1.0
+                ],
+                [
+                  -0.4,
+                  -0.3,
+                  1.0
+                ],
+                [
+                  0.4,
+                  -0.3,
+                  1.0
+                ],
+                [
+                  0.4,
+                  -0.3,
+                  1.0
+                ],
+                [
+                  0.4,
+                  0.3,
+                  1.0
+                ],
+                [
+                  0.4,
+                  0.3,
+                  1.0
+                ],
+                [
+                  -0.4,
+                  0.3,
+                  1.0
+                ],
+                [
+                  -0.4,
+                  0.3,
+                  1.0
+                ],
+                [
+                  -0.4,
+                  -0.3,
+                  2.0
+                ],
+                [
+                  -0.4,
+                  -0.3,
+                  2.0
+                ],
+                [
+                  -0.4,
+                  -0.3,
+                  2.0
+                ],
+                [
+                  0.4,
+                  -0.3,
+                  2.0
+                ],
+                [
+                  0.4,
+                  -0.3,
+                  2.0
+                ],
+                [
+                  0.4,
+                  -0.3,
+                  2.0
+                ],
+                [
+                  0.4,
+                  0.3,
+                  2.0
+                ],
+                [
+                  0.4,
+                  0.3,
+                  2.0
+                ],
+                [
+                  0.4,
+                  0.3,
+                  2.0
+                ],
+                [
+                  -0.4,
+                  0.3,
+                  2.0
+                ],
+                [
+                  -0.4,
+                  0.3,
+                  2.0
+                ],
+                [
+                  -0.4,
+                  0.3,
+                  2.0
+                ]
+              ]
+            },
+            "modifiers": [
+              {
+                "name": "Armature",
+                "object": "CharacterRig",
+                "show_render": true,
+                "show_viewport": true,
+                "type": "ARMATURE",
+                "use_deform_preserve_volume": false
+              }
+            ],
+            "name": "Character",
+            "parent": "CharacterRig",
+            "parent_bone": "",
+            "parent_type": "OBJECT",
+            "type": "MESH"
+          },
+          {
+            "animation": {
+              "action": "Idle",
+              "action_slot": "OBCharacterRig",
+              "nla_tracks": [
+                {
+                  "mute": true,
+                  "name": "Idle",
+                  "solo": false,
+                  "strips": [
+                    {
+                      "action": "Idle",
+                      "action_frame_end": 30.0,
+                      "action_frame_start": 1.0,
+                      "blend_type": "REPLACE",
+                      "extrapolation": "HOLD",
+                      "frame_end": 30.0,
+                      "frame_start": 1.0,
+                      "mute": false,
+                      "name": "Idle",
+                      "repeat": 1.0,
+                      "scale": 1.0
+                    }
+                  ]
+                }
+              ]
+            },
+            "armature": {
+              "bones": [
+                {
+                  "head": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "matrix_local": [
+                    [
+                      1.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "name": "Root",
+                  "parent": null,
+                  "tail": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "use_deform": true
+                },
+                {
+                  "head": [
+                    0.0,
+                    0.0,
+                    1.0
+                  ],
+                  "matrix_local": [
+                    [
+                      1.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      1.0,
+                      0.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "name": "Tip",
+                  "parent": "Root",
+                  "tail": [
+                    0.0,
+                    0.0,
+                    2.0
+                  ],
+                  "use_deform": true
+                }
+              ],
+              "pose_bones": [
+                {
+                  "location": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "matrix": [
+                    [
+                      1.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      1.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "name": "Root",
+                  "rotation_euler": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                },
+                {
+                  "location": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "matrix": [
+                    [
+                      1.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      -1.0,
+                      0.0
+                    ],
+                    [
+                      0.0,
+                      1.0,
+                      0.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      0.0,
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "name": "Tip",
+                  "rotation_euler": [
+                    0.0,
+                    0.0,
+                    0.0
+                  ],
+                  "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                  ]
+                }
+              ]
+            },
+            "custom_properties": {
+              "asset_role": "character"
+            },
+            "matrix_local": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "matrix_parent_inverse": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "matrix_world": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "modifiers": [],
+            "name": "CharacterRig",
+            "parent": null,
+            "parent_bone": "",
+            "parent_type": "OBJECT",
+            "type": "ARMATURE"
+          },
+          {
+            "animation": null,
+            "custom_properties": {},
+            "matrix_local": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "matrix_parent_inverse": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "matrix_world": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "mesh": {
+              "custom_normals": null,
+              "custom_properties": {},
+              "data_name": "Icosphere",
+              "loops": [
+                0,
+                13,
+                12,
+                1,
+                13,
+                15,
+                0,
+                12,
+                17,
+                0,
+                17,
+                19,
+                0,
+                19,
+                16,
+                1,
+                15,
+                22,
+                2,
+                14,
+                24,
+                3,
+                18,
+                26,
+                4,
+                20,
+                28,
+                5,
+                21,
+                30,
+                1,
+                22,
+                25,
+                2,
+                24,
+                27,
+                3,
+                26,
+                29,
+                4,
+                28,
+                31,
+                5,
+                30,
+                23,
+                6,
+                32,
+                37,
+                7,
+                33,
+                39,
+                8,
+                34,
+                40,
+                9,
+                35,
+                41,
+                10,
+                36,
+                38,
+                38,
+                41,
+                11,
+                38,
+                36,
+                41,
+                36,
+                9,
+                41,
+                41,
+                40,
+                11,
+                41,
+                35,
+                40,
+                35,
+                8,
+                40,
+                40,
+                39,
+                11,
+                40,
+                34,
+                39,
+                34,
+                7,
+                39,
+                39,
+                37,
+                11,
+                39,
+                33,
+                37,
+                33,
+                6,
+                37,
+                37,
+                38,
+                11,
+                37,
+                32,
+                38,
+                32,
+                10,
+                38,
+                23,
+                36,
+                10,
+                23,
+                30,
+                36,
+                30,
+                9,
+                36,
+                31,
+                35,
+                9,
+                31,
+                28,
+                35,
+                28,
+                8,
+                35,
+                29,
+                34,
+                8,
+                29,
+                26,
+                34,
+                26,
+                7,
+                34,
+                27,
+                33,
+                7,
+                27,
+                24,
+                33,
+                24,
+                6,
+                33,
+                25,
+                32,
+                6,
+                25,
+                22,
+                32,
+                22,
+                10,
+                32,
+                30,
+                31,
+                9,
+                30,
+                21,
+                31,
+                21,
+                4,
+                31,
+                28,
+                29,
+                8,
+                28,
+                20,
+                29,
+                20,
+                3,
+                29,
+                26,
+                27,
+                7,
+                26,
+                18,
+                27,
+                18,
+                2,
+                27,
+                24,
+                25,
+                6,
+                24,
+                14,
+                25,
+                14,
+                1,
+                25,
+                22,
+                23,
+                10,
+                22,
+                15,
+                23,
+                15,
+                5,
+                23,
+                16,
+                21,
+                5,
+                16,
+                19,
+                21,
+                19,
+                4,
+                21,
+                19,
+                20,
+                4,
+                19,
+                17,
+                20,
+                17,
+                3,
+                20,
+                17,
+                18,
+                3,
+                17,
+                12,
+                18,
+                12,
+                2,
+                18,
+                15,
+                16,
+                5,
+                15,
+                13,
+                16,
+                13,
+                0,
+                16,
+                12,
+                14,
+                2,
+                12,
+                13,
+                14,
+                13,
+                1,
+                14
+              ],
+              "materials": [],
+              "polygons": [
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    0,
+                    13,
+                    12
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    1,
+                    13,
+                    15
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    0,
+                    12,
+                    17
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    0,
+                    17,
+                    19
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    0,
+                    19,
+                    16
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    1,
+                    15,
+                    22
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    2,
+                    14,
+                    24
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    3,
+                    18,
+                    26
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    4,
+                    20,
+                    28
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    5,
+                    21,
+                    30
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    1,
+                    22,
+                    25
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    2,
+                    24,
+                    27
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    3,
+                    26,
+                    29
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    4,
+                    28,
+                    31
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    5,
+                    30,
+                    23
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    6,
+                    32,
+                    37
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    7,
+                    33,
+                    39
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    8,
+                    34,
+                    40
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    9,
+                    35,
+                    41
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    10,
+                    36,
+                    38
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    38,
+                    41,
+                    11
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    38,
+                    36,
+                    41
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    36,
+                    9,
+                    41
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    41,
+                    40,
+                    11
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    41,
+                    35,
+                    40
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    35,
+                    8,
+                    40
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    40,
+                    39,
+                    11
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    40,
+                    34,
+                    39
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    34,
+                    7,
+                    39
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    39,
+                    37,
+                    11
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    39,
+                    33,
+                    37
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    33,
+                    6,
+                    37
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    37,
+                    38,
+                    11
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    37,
+                    32,
+                    38
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    32,
+                    10,
+                    38
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    23,
+                    36,
+                    10
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    23,
+                    30,
+                    36
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    30,
+                    9,
+                    36
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    31,
+                    35,
+                    9
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    31,
+                    28,
+                    35
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    28,
+                    8,
+                    35
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    29,
+                    34,
+                    8
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    29,
+                    26,
+                    34
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    26,
+                    7,
+                    34
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    27,
+                    33,
+                    7
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    27,
+                    24,
+                    33
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    24,
+                    6,
+                    33
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    25,
+                    32,
+                    6
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    25,
+                    22,
+                    32
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    22,
+                    10,
+                    32
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    30,
+                    31,
+                    9
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    30,
+                    21,
+                    31
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    21,
+                    4,
+                    31
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    28,
+                    29,
+                    8
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    28,
+                    20,
+                    29
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    20,
+                    3,
+                    29
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    26,
+                    27,
+                    7
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    26,
+                    18,
+                    27
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    18,
+                    2,
+                    27
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    24,
+                    25,
+                    6
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    24,
+                    14,
+                    25
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    14,
+                    1,
+                    25
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    22,
+                    23,
+                    10
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    22,
+                    15,
+                    23
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    15,
+                    5,
+                    23
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    16,
+                    21,
+                    5
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    16,
+                    19,
+                    21
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    19,
+                    4,
+                    21
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    19,
+                    20,
+                    4
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    19,
+                    17,
+                    20
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    17,
+                    3,
+                    20
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    17,
+                    18,
+                    3
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    17,
+                    12,
+                    18
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    12,
+                    2,
+                    18
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    15,
+                    16,
+                    5
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    15,
+                    13,
+                    16
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    13,
+                    0,
+                    16
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    12,
+                    14,
+                    2
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    12,
+                    13,
+                    14
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": false,
+                  "vertices": [
+                    13,
+                    1,
+                    14
+                  ]
+                }
+              ],
+              "shape_keys": null,
+              "uv_layers": [
+                {
+                  "active_render": true,
+                  "loops": [
+                    [
+                      0.181819,
+                      0.0
+                    ],
+                    [
+                      0.227273,
+                      0.078731
+                    ],
+                    [
+                      0.136365,
+                      0.078731
+                    ],
+                    [
+                      0.272728,
+                      0.157461
+                    ],
+                    [
+                      0.318182,
+                      0.078731
+                    ],
+                    [
+                      0.363637,
+                      0.157461
+                    ],
+                    [
+                      0.909091,
+                      0.0
+                    ],
+                    [
+                      0.954545,
+                      0.078731
+                    ],
+                    [
+                      0.863636,
+                      0.078731
+                    ],
+                    [
+                      0.727273,
+                      0.0
+                    ],
+                    [
+                      0.772727,
+                      0.078731
+                    ],
+                    [
+                      0.681818,
+                      0.078731
+                    ],
+                    [
+                      0.545455,
+                      0.0
+                    ],
+                    [
+                      0.590909,
+                      0.078731
+                    ],
+                    [
+                      0.5,
+                      0.078731
+                    ],
+                    [
+                      0.272728,
+                      0.157461
+                    ],
+                    [
+                      0.363637,
+                      0.157461
+                    ],
+                    [
+                      0.318182,
+                      0.236191
+                    ],
+                    [
+                      0.09091,
+                      0.157461
+                    ],
+                    [
+                      0.181819,
+                      0.157461
+                    ],
+                    [
+                      0.136365,
+                      0.236191
+                    ],
+                    [
+                      0.818182,
+                      0.157461
+                    ],
+                    [
+                      0.909091,
+                      0.157461
+                    ],
+                    [
+                      0.863636,
+                      0.236191
+                    ],
+                    [
+                      0.636364,
+                      0.157461
+                    ],
+                    [
+                      0.727273,
+                      0.157461
+                    ],
+                    [
+                      0.681818,
+                      0.236191
+                    ],
+                    [
+                      0.454546,
+                      0.157461
+                    ],
+                    [
+                      0.545455,
+                      0.157461
+                    ],
+                    [
+                      0.5,
+                      0.236191
+                    ],
+                    [
+                      0.272728,
+                      0.157461
+                    ],
+                    [
+                      0.318182,
+                      0.236191
+                    ],
+                    [
+                      0.227273,
+                      0.236191
+                    ],
+                    [
+                      0.09091,
+                      0.157461
+                    ],
+                    [
+                      0.136365,
+                      0.236191
+                    ],
+                    [
+                      0.045455,
+                      0.236191
+                    ],
+                    [
+                      0.818182,
+                      0.157461
+                    ],
+                    [
+                      0.863636,
+                      0.236191
+                    ],
+                    [
+                      0.772727,
+                      0.236191
+                    ],
+                    [
+                      0.636364,
+                      0.157461
+                    ],
+                    [
+                      0.681818,
+                      0.236191
+                    ],
+                    [
+                      0.590909,
+                      0.236191
+                    ],
+                    [
+                      0.454546,
+                      0.157461
+                    ],
+                    [
+                      0.5,
+                      0.236191
+                    ],
+                    [
+                      0.409092,
+                      0.236191
+                    ],
+                    [
+                      0.181819,
+                      0.314921
+                    ],
+                    [
+                      0.272728,
+                      0.314921
+                    ],
+                    [
+                      0.227273,
+                      0.393651
+                    ],
+                    [
+                      0.0,
+                      0.314921
+                    ],
+                    [
+                      0.09091,
+                      0.314921
+                    ],
+                    [
+                      0.045455,
+                      0.393651
+                    ],
+                    [
+                      0.727273,
+                      0.314921
+                    ],
+                    [
+                      0.818182,
+                      0.314921
+                    ],
+                    [
+                      0.772727,
+                      0.393651
+                    ],
+                    [
+                      0.545455,
+                      0.314921
+                    ],
+                    [
+                      0.636364,
+                      0.314921
+                    ],
+                    [
+                      0.590909,
+                      0.393651
+                    ],
+                    [
+                      0.363637,
+                      0.314921
+                    ],
+                    [
+                      0.454546,
+                      0.314921
+                    ],
+                    [
+                      0.409092,
+                      0.393651
+                    ],
+                    [
+                      0.409092,
+                      0.393651
+                    ],
+                    [
+                      0.5,
+                      0.393651
+                    ],
+                    [
+                      0.454546,
+                      0.472382
+                    ],
+                    [
+                      0.409092,
+                      0.393651
+                    ],
+                    [
+                      0.454546,
+                      0.314921
+                    ],
+                    [
+                      0.5,
+                      0.393651
+                    ],
+                    [
+                      0.454546,
+                      0.314921
+                    ],
+                    [
+                      0.545455,
+                      0.314921
+                    ],
+                    [
+                      0.5,
+                      0.393651
+                    ],
+                    [
+                      0.590909,
+                      0.393651
+                    ],
+                    [
+                      0.681818,
+                      0.393651
+                    ],
+                    [
+                      0.636364,
+                      0.472382
+                    ],
+                    [
+                      0.590909,
+                      0.393651
+                    ],
+                    [
+                      0.636364,
+                      0.314921
+                    ],
+                    [
+                      0.681818,
+                      0.393651
+                    ],
+                    [
+                      0.636364,
+                      0.314921
+                    ],
+                    [
+                      0.727273,
+                      0.314921
+                    ],
+                    [
+                      0.681818,
+                      0.393651
+                    ],
+                    [
+                      0.772727,
+                      0.393651
+                    ],
+                    [
+                      0.863636,
+                      0.393651
+                    ],
+                    [
+                      0.818182,
+                      0.472382
+                    ],
+                    [
+                      0.772727,
+                      0.393651
+                    ],
+                    [
+                      0.818182,
+                      0.314921
+                    ],
+                    [
+                      0.863636,
+                      0.393651
+                    ],
+                    [
+                      0.818182,
+                      0.314921
+                    ],
+                    [
+                      0.909091,
+                      0.314921
+                    ],
+                    [
+                      0.863636,
+                      0.393651
+                    ],
+                    [
+                      0.045455,
+                      0.393651
+                    ],
+                    [
+                      0.136365,
+                      0.393651
+                    ],
+                    [
+                      0.09091,
+                      0.472382
+                    ],
+                    [
+                      0.045455,
+                      0.393651
+                    ],
+                    [
+                      0.09091,
+                      0.314921
+                    ],
+                    [
+                      0.136365,
+                      0.393651
+                    ],
+                    [
+                      0.09091,
+                      0.314921
+                    ],
+                    [
+                      0.181819,
+                      0.314921
+                    ],
+                    [
+                      0.136365,
+                      0.393651
+                    ],
+                    [
+                      0.227273,
+                      0.393651
+                    ],
+                    [
+                      0.318182,
+                      0.393651
+                    ],
+                    [
+                      0.272728,
+                      0.472382
+                    ],
+                    [
+                      0.227273,
+                      0.393651
+                    ],
+                    [
+                      0.272728,
+                      0.314921
+                    ],
+                    [
+                      0.318182,
+                      0.393651
+                    ],
+                    [
+                      0.272728,
+                      0.314921
+                    ],
+                    [
+                      0.363637,
+                      0.314921
+                    ],
+                    [
+                      0.318182,
+                      0.393651
+                    ],
+                    [
+                      0.409092,
+                      0.236191
+                    ],
+                    [
+                      0.454546,
+                      0.314921
+                    ],
+                    [
+                      0.363637,
+                      0.314921
+                    ],
+                    [
+                      0.409092,
+                      0.236191
+                    ],
+                    [
+                      0.5,
+                      0.236191
+                    ],
+                    [
+                      0.454546,
+                      0.314921
+                    ],
+                    [
+                      0.5,
+                      0.236191
+                    ],
+                    [
+                      0.545455,
+                      0.314921
+                    ],
+                    [
+                      0.454546,
+                      0.314921
+                    ],
+                    [
+                      0.590909,
+                      0.236191
+                    ],
+                    [
+                      0.636364,
+                      0.314921
+                    ],
+                    [
+                      0.545455,
+                      0.314921
+                    ],
+                    [
+                      0.590909,
+                      0.236191
+                    ],
+                    [
+                      0.681818,
+                      0.236191
+                    ],
+                    [
+                      0.636364,
+                      0.314921
+                    ],
+                    [
+                      0.681818,
+                      0.236191
+                    ],
+                    [
+                      0.727273,
+                      0.314921
+                    ],
+                    [
+                      0.636364,
+                      0.314921
+                    ],
+                    [
+                      0.772727,
+                      0.236191
+                    ],
+                    [
+                      0.818182,
+                      0.314921
+                    ],
+                    [
+                      0.727273,
+                      0.314921
+                    ],
+                    [
+                      0.772727,
+                      0.236191
+                    ],
+                    [
+                      0.863636,
+                      0.236191
+                    ],
+                    [
+                      0.818182,
+                      0.314921
+                    ],
+                    [
+                      0.863636,
+                      0.236191
+                    ],
+                    [
+                      0.909091,
+                      0.314921
+                    ],
+                    [
+                      0.818182,
+                      0.314921
+                    ],
+                    [
+                      0.045455,
+                      0.236191
+                    ],
+                    [
+                      0.09091,
+                      0.314921
+                    ],
+                    [
+                      0.0,
+                      0.314921
+                    ],
+                    [
+                      0.045455,
+                      0.236191
+                    ],
+                    [
+                      0.136365,
+                      0.236191
+                    ],
+                    [
+                      0.09091,
+                      0.314921
+                    ],
+                    [
+                      0.136365,
+                      0.236191
+                    ],
+                    [
+                      0.181819,
+                      0.314921
+                    ],
+                    [
+                      0.09091,
+                      0.314921
+                    ],
+                    [
+                      0.227273,
+                      0.236191
+                    ],
+                    [
+                      0.272728,
+                      0.314921
+                    ],
+                    [
+                      0.181819,
+                      0.314921
+                    ],
+                    [
+                      0.227273,
+                      0.236191
+                    ],
+                    [
+                      0.318182,
+                      0.236191
+                    ],
+                    [
+                      0.272728,
+                      0.314921
+                    ],
+                    [
+                      0.318182,
+                      0.236191
+                    ],
+                    [
+                      0.363637,
+                      0.314921
+                    ],
+                    [
+                      0.272728,
+                      0.314921
+                    ],
+                    [
+                      0.5,
+                      0.236191
+                    ],
+                    [
+                      0.590909,
+                      0.236191
+                    ],
+                    [
+                      0.545455,
+                      0.314921
+                    ],
+                    [
+                      0.5,
+                      0.236191
+                    ],
+                    [
+                      0.545455,
+                      0.157461
+                    ],
+                    [
+                      0.590909,
+                      0.236191
+                    ],
+                    [
+                      0.545455,
+                      0.157461
+                    ],
+                    [
+                      0.636364,
+                      0.157461
+                    ],
+                    [
+                      0.590909,
+                      0.236191
+                    ],
+                    [
+                      0.681818,
+                      0.236191
+                    ],
+                    [
+                      0.772727,
+                      0.236191
+                    ],
+                    [
+                      0.727273,
+                      0.314921
+                    ],
+                    [
+                      0.681818,
+                      0.236191
+                    ],
+                    [
+                      0.727273,
+                      0.157461
+                    ],
+                    [
+                      0.772727,
+                      0.236191
+                    ],
+                    [
+                      0.727273,
+                      0.157461
+                    ],
+                    [
+                      0.818182,
+                      0.157461
+                    ],
+                    [
+                      0.772727,
+                      0.236191
+                    ],
+                    [
+                      0.863636,
+                      0.236191
+                    ],
+                    [
+                      0.954545,
+                      0.236191
+                    ],
+                    [
+                      0.909091,
+                      0.314921
+                    ],
+                    [
+                      0.863636,
+                      0.236191
+                    ],
+                    [
+                      0.909091,
+                      0.157461
+                    ],
+                    [
+                      0.954545,
+                      0.236191
+                    ],
+                    [
+                      0.909091,
+                      0.157461
+                    ],
+                    [
+                      1.0,
+                      0.157461
+                    ],
+                    [
+                      0.954545,
+                      0.236191
+                    ],
+                    [
+                      0.136365,
+                      0.236191
+                    ],
+                    [
+                      0.227273,
+                      0.236191
+                    ],
+                    [
+                      0.181819,
+                      0.314921
+                    ],
+                    [
+                      0.136365,
+                      0.236191
+                    ],
+                    [
+                      0.181819,
+                      0.157461
+                    ],
+                    [
+                      0.227273,
+                      0.236191
+                    ],
+                    [
+                      0.181819,
+                      0.157461
+                    ],
+                    [
+                      0.272728,
+                      0.157461
+                    ],
+                    [
+                      0.227273,
+                      0.236191
+                    ],
+                    [
+                      0.318182,
+                      0.236191
+                    ],
+                    [
+                      0.409092,
+                      0.236191
+                    ],
+                    [
+                      0.363637,
+                      0.314921
+                    ],
+                    [
+                      0.318182,
+                      0.236191
+                    ],
+                    [
+                      0.363637,
+                      0.157461
+                    ],
+                    [
+                      0.409092,
+                      0.236191
+                    ],
+                    [
+                      0.363637,
+                      0.157461
+                    ],
+                    [
+                      0.454546,
+                      0.157461
+                    ],
+                    [
+                      0.409092,
+                      0.236191
+                    ],
+                    [
+                      0.5,
+                      0.078731
+                    ],
+                    [
+                      0.545455,
+                      0.157461
+                    ],
+                    [
+                      0.454546,
+                      0.157461
+                    ],
+                    [
+                      0.5,
+                      0.078731
+                    ],
+                    [
+                      0.590909,
+                      0.078731
+                    ],
+                    [
+                      0.545455,
+                      0.157461
+                    ],
+                    [
+                      0.590909,
+                      0.078731
+                    ],
+                    [
+                      0.636364,
+                      0.157461
+                    ],
+                    [
+                      0.545455,
+                      0.157461
+                    ],
+                    [
+                      0.681818,
+                      0.078731
+                    ],
+                    [
+                      0.727273,
+                      0.157461
+                    ],
+                    [
+                      0.636364,
+                      0.157461
+                    ],
+                    [
+                      0.681818,
+                      0.078731
+                    ],
+                    [
+                      0.772727,
+                      0.078731
+                    ],
+                    [
+                      0.727273,
+                      0.157461
+                    ],
+                    [
+                      0.772727,
+                      0.078731
+                    ],
+                    [
+                      0.818182,
+                      0.157461
+                    ],
+                    [
+                      0.727273,
+                      0.157461
+                    ],
+                    [
+                      0.863636,
+                      0.078731
+                    ],
+                    [
+                      0.909091,
+                      0.157461
+                    ],
+                    [
+                      0.818182,
+                      0.157461
+                    ],
+                    [
+                      0.863636,
+                      0.078731
+                    ],
+                    [
+                      0.954545,
+                      0.078731
+                    ],
+                    [
+                      0.909091,
+                      0.157461
+                    ],
+                    [
+                      0.954545,
+                      0.078731
+                    ],
+                    [
+                      1.0,
+                      0.157461
+                    ],
+                    [
+                      0.909091,
+                      0.157461
+                    ],
+                    [
+                      0.363637,
+                      0.157461
+                    ],
+                    [
+                      0.409092,
+                      0.078731
+                    ],
+                    [
+                      0.454546,
+                      0.157461
+                    ],
+                    [
+                      0.363637,
+                      0.157461
+                    ],
+                    [
+                      0.318182,
+                      0.078731
+                    ],
+                    [
+                      0.409092,
+                      0.078731
+                    ],
+                    [
+                      0.318182,
+                      0.078731
+                    ],
+                    [
+                      0.363637,
+                      0.0
+                    ],
+                    [
+                      0.409092,
+                      0.078731
+                    ],
+                    [
+                      0.136365,
+                      0.078731
+                    ],
+                    [
+                      0.181819,
+                      0.157461
+                    ],
+                    [
+                      0.09091,
+                      0.157461
+                    ],
+                    [
+                      0.136365,
+                      0.078731
+                    ],
+                    [
+                      0.227273,
+                      0.078731
+                    ],
+                    [
+                      0.181819,
+                      0.157461
+                    ],
+                    [
+                      0.227273,
+                      0.078731
+                    ],
+                    [
+                      0.272728,
+                      0.157461
+                    ],
+                    [
+                      0.181819,
+                      0.157461
+                    ]
+                  ],
+                  "name": "UVMap"
+                }
+              ],
+              "vertex_weights": [
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                []
+              ],
+              "vertices": [
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.723607,
+                  -0.525725,
+                  -0.44722
+                ],
+                [
+                  -0.276388,
+                  -0.850649,
+                  -0.44722
+                ],
+                [
+                  -0.894426,
+                  0.0,
+                  -0.447216
+                ],
+                [
+                  -0.276388,
+                  0.850649,
+                  -0.44722
+                ],
+                [
+                  0.723607,
+                  0.525725,
+                  -0.44722
+                ],
+                [
+                  0.276388,
+                  -0.850649,
+                  0.44722
+                ],
+                [
+                  -0.723607,
+                  -0.525725,
+                  0.44722
+                ],
+                [
+                  -0.723607,
+                  0.525725,
+                  0.44722
+                ],
+                [
+                  0.276388,
+                  0.850649,
+                  0.44722
+                ],
+                [
+                  0.894426,
+                  0.0,
+                  0.447216
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  -0.162456,
+                  -0.499995,
+                  -0.850654
+                ],
+                [
+                  0.425323,
+                  -0.309011,
+                  -0.850654
+                ],
+                [
+                  0.262869,
+                  -0.809012,
+                  -0.525738
+                ],
+                [
+                  0.850648,
+                  0.0,
+                  -0.525736
+                ],
+                [
+                  0.425323,
+                  0.309011,
+                  -0.850654
+                ],
+                [
+                  -0.52573,
+                  0.0,
+                  -0.850652
+                ],
+                [
+                  -0.688189,
+                  -0.499997,
+                  -0.525736
+                ],
+                [
+                  -0.162456,
+                  0.499995,
+                  -0.850654
+                ],
+                [
+                  -0.688189,
+                  0.499997,
+                  -0.525736
+                ],
+                [
+                  0.262869,
+                  0.809012,
+                  -0.525738
+                ],
+                [
+                  0.951058,
+                  -0.309013,
+                  0.0
+                ],
+                [
+                  0.951058,
+                  0.309013,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.587786,
+                  -0.809017,
+                  0.0
+                ],
+                [
+                  -0.951058,
+                  -0.309013,
+                  0.0
+                ],
+                [
+                  -0.587786,
+                  -0.809017,
+                  0.0
+                ],
+                [
+                  -0.587786,
+                  0.809017,
+                  0.0
+                ],
+                [
+                  -0.951058,
+                  0.309013,
+                  0.0
+                ],
+                [
+                  0.587786,
+                  0.809017,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.688189,
+                  -0.499997,
+                  0.525736
+                ],
+                [
+                  -0.262869,
+                  -0.809012,
+                  0.525738
+                ],
+                [
+                  -0.850648,
+                  0.0,
+                  0.525736
+                ],
+                [
+                  -0.262869,
+                  0.809012,
+                  0.525738
+                ],
+                [
+                  0.688189,
+                  0.499997,
+                  0.525736
+                ],
+                [
+                  0.162456,
+                  -0.499995,
+                  0.850654
+                ],
+                [
+                  0.52573,
+                  0.0,
+                  0.850652
+                ],
+                [
+                  -0.425323,
+                  -0.309011,
+                  0.850654
+                ],
+                [
+                  -0.425323,
+                  0.309011,
+                  0.850654
+                ],
+                [
+                  0.162456,
+                  0.499995,
+                  0.850654
+                ]
+              ]
+            },
+            "modifiers": [],
+            "name": "Icosphere",
+            "parent": null,
+            "parent_bone": "",
+            "parent_type": "OBJECT",
+            "type": "MESH"
+          }
+        ]
+      },
+      "status": "ok"
+    }
+  ],
+  "scene": "character",
+  "settings": {
+    "apply_loc": true,
+    "apply_rot": true,
+    "apply_rot_rotated": true,
+    "apply_scale": true,
+    "custom_export_forward_axis": "-Z",
+    "custom_export_path": true,
+    "custom_export_scale_value": 1.0,
+    "custom_export_up_axis": "Y",
+    "custom_fbx_name": "",
+    "delete_mats_before_export": false,
+    "export_add_leaf_bones": false,
+    "export_combine_meshes": false,
+    "export_custom_options": false,
+    "export_custom_props": true,
+    "export_format": "GLTF",
+    "export_loose_edges": false,
+    "export_mode": "ALL",
+    "export_only_deform_bones": false,
+    "export_smoothing": "OFF",
+    "export_tangent_space": false,
+    "export_target_engine": "UNITY",
+    "export_vc_color_space": "LINEAR",
+    "gltf_export_attributes": false,
+    "gltf_export_image_format": "AUTO",
+    "set_custom_fbx_name": false,
+    "triangulate_before_export": false,
+    "use_collection_instance_offset": false,
+    "use_custom_export_axes": false,
+    "use_custom_export_scale": false
+  },
+  "source_snapshot": {
+    "actions": [
+      {
+        "fcurves": [
+          {
+            "array_index": 0,
+            "data_path": "pose.bones[\"Tip\"].rotation_euler",
+            "group": "Tip",
+            "keys": [
+              {
+                "co": [
+                  1.0,
+                  0.0
+                ],
+                "handle_left": [
+                  -8.666667,
+                  0.0
+                ],
+                "handle_right": [
+                  10.666667,
+                  0.0
+                ],
+                "interpolation": "BEZIER"
+              },
+              {
+                "co": [
+                  30.0,
+                  0.0
+                ],
+                "handle_left": [
+                  20.333332,
+                  0.0
+                ],
+                "handle_right": [
+                  39.666668,
+                  0.0
+                ],
+                "interpolation": "BEZIER"
+              }
+            ],
+            "mute": false
+          },
+          {
+            "array_index": 1,
+            "data_path": "pose.bones[\"Tip\"].rotation_euler",
+            "group": "Tip",
+            "keys": [
+              {
+                "co": [
+                  1.0,
+                  0.0
+                ],
+                "handle_left": [
+                  -8.666667,
+                  0.0
+                ],
+                "handle_right": [
+                  10.666667,
+                  0.0
+                ],
+                "interpolation": "BEZIER"
+              },
+              {
+                "co": [
+                  30.0,
+                  0.0
+                ],
+                "handle_left": [
+                  20.333332,
+                  0.0
+                ],
+                "handle_right": [
+                  39.666668,
+                  0.0
+                ],
+                "interpolation": "BEZIER"
+              }
+            ],
+            "mute": false
+          },
+          {
+            "array_index": 2,
+            "data_path": "pose.bones[\"Tip\"].rotation_euler",
+            "group": "Tip",
+            "keys": [
+              {
+                "co": [
+                  1.0,
+                  0.0
+                ],
+                "handle_left": [
+                  -8.666667,
+                  0.0
+                ],
+                "handle_right": [
+                  10.666667,
+                  0.0
+                ],
+                "interpolation": "BEZIER"
+              },
+              {
+                "co": [
+                  30.0,
+                  0.610865
+                ],
+                "handle_left": [
+                  20.333332,
+                  0.610865
+                ],
+                "handle_right": [
+                  39.666668,
+                  0.610865
+                ],
+                "interpolation": "BEZIER"
+              }
+            ],
+            "mute": false
+          }
+        ],
+        "frame_range": [
+          1.0,
+          30.0
+        ],
+        "name": "Idle",
+        "slots": [
+          {
+            "identifier": "OBCharacterRig",
+            "target_id_type": "OBJECT"
+          }
+        ],
+        "use_fake_user": true
+      }
+    ],
+    "fps": 24,
+    "frame": 1,
+    "frame_end": 30,
+    "frame_start": 1,
+    "objects": [
+      {
+        "animation": null,
+        "custom_properties": {},
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "matrix_parent_inverse": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "matrix_world": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mesh": {
+          "custom_normals": null,
+          "custom_properties": {},
+          "data_name": "Character_Geometry",
+          "loops": [
+            0,
+            3,
+            2,
+            1,
+            8,
+            9,
+            10,
+            11,
+            0,
+            1,
+            5,
+            4,
+            1,
+            2,
+            6,
+            5,
+            2,
+            3,
+            7,
+            6,
+            3,
+            0,
+            4,
+            7,
+            4,
+            5,
+            9,
+            8,
+            5,
+            6,
+            10,
+            9,
+            6,
+            7,
+            11,
+            10,
+            7,
+            4,
+            8,
+            11
+          ],
+          "materials": [
+            "CharacterMaterial"
+          ],
+          "polygons": [
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                0,
+                3,
+                2,
+                1
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                8,
+                9,
+                10,
+                11
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                0,
+                1,
+                5,
+                4
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                1,
+                2,
+                6,
+                5
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                2,
+                3,
+                7,
+                6
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                3,
+                0,
+                4,
+                7
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                4,
+                5,
+                9,
+                8
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                5,
+                6,
+                10,
+                9
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                6,
+                7,
+                11,
+                10
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                7,
+                4,
+                8,
+                11
+              ]
+            }
+          ],
+          "shape_keys": null,
+          "uv_layers": [],
+          "vertex_weights": [
+            [
+              {
+                "group": "Root",
+                "weight": 1.0
+              }
+            ],
+            [
+              {
+                "group": "Root",
+                "weight": 1.0
+              }
+            ],
+            [
+              {
+                "group": "Root",
+                "weight": 1.0
+              }
+            ],
+            [
+              {
+                "group": "Root",
+                "weight": 1.0
+              }
+            ],
+            [
+              {
+                "group": "Root",
+                "weight": 0.5
+              },
+              {
+                "group": "Tip",
+                "weight": 0.5
+              }
+            ],
+            [
+              {
+                "group": "Root",
+                "weight": 0.5
+              },
+              {
+                "group": "Tip",
+                "weight": 0.5
+              }
+            ],
+            [
+              {
+                "group": "Root",
+                "weight": 0.5
+              },
+              {
+                "group": "Tip",
+                "weight": 0.5
+              }
+            ],
+            [
+              {
+                "group": "Root",
+                "weight": 0.5
+              },
+              {
+                "group": "Tip",
+                "weight": 0.5
+              }
+            ],
+            [
+              {
+                "group": "Tip",
+                "weight": 1.0
+              }
+            ],
+            [
+              {
+                "group": "Tip",
+                "weight": 1.0
+              }
+            ],
+            [
+              {
+                "group": "Tip",
+                "weight": 1.0
+              }
+            ],
+            [
+              {
+                "group": "Tip",
+                "weight": 1.0
+              }
+            ]
+          ],
+          "vertices": [
+            [
+              -0.4,
+              -0.3,
+              0.0
+            ],
+            [
+              0.4,
+              -0.3,
+              0.0
+            ],
+            [
+              0.4,
+              0.3,
+              0.0
+            ],
+            [
+              -0.4,
+              0.3,
+              0.0
+            ],
+            [
+              -0.4,
+              -0.3,
+              1.0
+            ],
+            [
+              0.4,
+              -0.3,
+              1.0
+            ],
+            [
+              0.4,
+              0.3,
+              1.0
+            ],
+            [
+              -0.4,
+              0.3,
+              1.0
+            ],
+            [
+              -0.4,
+              -0.3,
+              2.0
+            ],
+            [
+              0.4,
+              -0.3,
+              2.0
+            ],
+            [
+              0.4,
+              0.3,
+              2.0
+            ],
+            [
+              -0.4,
+              0.3,
+              2.0
+            ]
+          ]
+        },
+        "modifiers": [
+          {
+            "name": "CharacterArmature",
+            "object": "CharacterRig",
+            "show_render": true,
+            "show_viewport": true,
+            "type": "ARMATURE",
+            "use_deform_preserve_volume": false
+          }
+        ],
+        "name": "Character",
+        "parent": "CharacterRig",
+        "parent_bone": "",
+        "parent_type": "OBJECT",
+        "type": "MESH"
+      },
+      {
+        "animation": {
+          "action": "Idle",
+          "action_slot": "OBCharacterRig",
+          "nla_tracks": []
+        },
+        "armature": {
+          "bones": [
+            {
+              "head": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "matrix_local": [
+                [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "name": "Root",
+              "parent": null,
+              "tail": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "use_deform": true
+            },
+            {
+              "head": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "matrix_local": [
+                [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "name": "Tip",
+              "parent": "Root",
+              "tail": [
+                0.0,
+                0.0,
+                2.0
+              ],
+              "use_deform": true
+            }
+          ],
+          "pose_bones": [
+            {
+              "location": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "matrix": [
+                [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "name": "Root",
+              "rotation_euler": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "location": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "matrix": [
+                [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  0.0,
+                  1.0
+                ]
+              ],
+              "name": "Tip",
+              "rotation_euler": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        },
+        "custom_properties": {
+          "asset_role": "character"
+        },
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "matrix_parent_inverse": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "matrix_world": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "modifiers": [],
+        "name": "CharacterRig",
+        "parent": null,
+        "parent_bone": "",
+        "parent_type": "OBJECT",
+        "type": "ARMATURE"
+      }
+    ]
+  },
+  "status": "ok"
+}

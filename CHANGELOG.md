@@ -4,7 +4,11 @@
 
 ### New
 
+* [Export Tools] By Parent export now includes supported descendants when only the parent is selected, then restores the original selection. The optional Export Full Hierarchy setting (off by default) also exports the complete hierarchy from any selected member, without duplicating shared roots. (#45)
+
 ### Changed
+
+* [Export Tools] Reorganized export around modular pipeline steps and built-in presets without changing the existing UI.
 
 ### Fix
 

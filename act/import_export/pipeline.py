@@ -18,6 +18,7 @@ class ExportSettings:
 	apply_scale: bool
 	apply_loc: bool
 	use_collection_instance_offset: bool
+	export_full_hierarchy: bool
 	export_combine_meshes: bool
 	set_custom_fbx_name: bool
 	custom_fbx_name: str

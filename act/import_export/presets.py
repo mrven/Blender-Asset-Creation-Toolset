@@ -33,8 +33,11 @@ def default_preset(settings):
 		f"Default / {settings.export_format} / {settings.export_target_engine} / "
 		f"{settings.export_mode}"
 	)
+	prepare_steps = (PREPARE_OBJECTS_STEP,)
+	if settings.export_mode == "PARENT":
+		prepare_steps = ("expand_parent_selection",) + prepare_steps
 	return ExportPreset(
 		preset_id=preset_id,
 		label=label,
-		steps=(PREPARE_OBJECTS_STEP, mode_step),
+		steps=prepare_steps + (mode_step,),
 	)

@@ -216,6 +216,7 @@ class ACTAddonPreferences(bpy.types.AddonPreferences):
 	apply_scale: BoolProperty(name="", default=True, update=update_save_config)
 	apply_loc: BoolProperty(name="", default=True, update=update_save_config)
 	use_collection_instance_offset: BoolProperty(name="Use Collection Instance Offset", description="Export each collection relative to its Instance Offset instead of the world origin", default=False, update=update_save_config)
+	export_full_hierarchy: BoolProperty(name="Export Full Hierarchy", description="When any hierarchy member is selected, export from its top-level parent and include the complete hierarchy", default=False, update=update_save_config)
 	set_custom_fbx_name: BoolProperty(name="", update=update_save_config)
 	custom_fbx_name: StringProperty(name="", update=update_save_config)
 	delete_mats_before_export: BoolProperty(name="", update=update_save_config)
@@ -368,6 +369,9 @@ class ACTAddonPreferences(bpy.types.AddonPreferences):
 				row = box.row(align=True)
 				row.label(text="Target Engine")
 				row.prop(self, "export_target_engine")
+			if self.export_mode == "PARENT":
+				row = box.row(align=True)
+				row.prop(self, "export_full_hierarchy")
 			if self.export_mode == "COLLECTION":
 				row = box.row(align=True)
 				row.prop(self, "use_collection_instance_offset")

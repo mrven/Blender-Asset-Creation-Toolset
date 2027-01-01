@@ -22,6 +22,37 @@ def export_named(context, prefilter_name):
 	return utils.export_model(context.request.path, name, settings=context.settings)
 
 
+class ExpandParentSelectionStep(ExportStep):
+	"""Include supported descendants before preparing a parent hierarchy."""
+
+	step_id = "expand_parent_selection"
+	label = "Include parent hierarchy"
+
+	def execute(self, context):
+		roots = list(context.selected_objects)
+		if context.settings.export_full_hierarchy:
+			roots = []
+			seen_roots = set()
+			for obj in context.selected_objects:
+				root = obj
+				while root.parent is not None:
+					root = root.parent
+				if root not in seen_roots:
+					roots.append(root)
+					seen_roots.add(root)
+
+		seen = set()
+		ordered_objects = []
+		for root in roots:
+			for obj in (root, *root.children_recursive):
+				if obj in seen or obj.type not in {"MESH", "EMPTY", "ARMATURE", "CURVE", "FONT"}:
+					continue
+				obj.select_set(True)
+				seen.add(obj)
+				ordered_objects.append(obj)
+		context.selected_objects = ordered_objects
+
+
 class PrepareObjectsStep(ExportStep):
 	"""Make data export-safe, prepare modifiers and apply engine transforms."""
 
@@ -315,7 +346,7 @@ class ExportCollectionStep(ExportStep):
 
 STEP_REGISTRY = {
 	step.step_id: step
-	for step in (PrepareObjectsStep, ExportAllStep, ExportParentStep, ExportCollectionStep)
+	for step in (ExpandParentSelectionStep, PrepareObjectsStep, ExportAllStep, ExportParentStep, ExportCollectionStep)
 }
 
 

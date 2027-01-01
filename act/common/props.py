@@ -66,6 +66,7 @@ class ACTAddonProps(bpy.types.PropertyGroup):
 	apply_scale: BoolProperty(description="Apply Scale for Exported Models", default=True)
 	apply_loc: BoolProperty(description="Apply Location for Exported Models", default=True)
 	use_collection_instance_offset: BoolProperty(name="Use Collection Instance Offset", description="Export each collection relative to its Instance Offset instead of the world origin", default=False)
+	export_full_hierarchy: BoolProperty(name="Export Full Hierarchy", description="When any hierarchy member is selected, export from its top-level parent and include the complete hierarchy", default=False)
 	set_custom_fbx_name: BoolProperty(description="Set Custom Name for FBX")
 	custom_fbx_name: StringProperty(name="", description="Custom Name for FBX")
 	custom_export_path: BoolProperty(description="Custom Export Path")

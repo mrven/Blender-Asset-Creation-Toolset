@@ -1,0 +1,1075 @@
+{
+  "case_id": "shape_keys",
+  "files": [
+    {
+      "path": "MorphAsset.fbx",
+      "sha256": "824205dd33faa676b7b3071e259412b3c6af1815000f3e678184e254b1edf83b",
+      "size": 16508,
+      "snapshot": {
+        "actions": [],
+        "fps": 24,
+        "frame": 1,
+        "frame_end": 250,
+        "frame_start": 1,
+        "objects": [
+          {
+            "animation": null,
+            "custom_properties": {
+              "asset_role": "baseline",
+              "enabled": 1,
+              "lod": 0
+            },
+            "matrix_local": [
+              [
+                -1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "matrix_parent_inverse": [
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "matrix_world": [
+              [
+                -1.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                -1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "mesh": {
+              "custom_normals": [
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  -1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  -1.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  -1.0,
+                  0.0,
+                  0.0
+                ]
+              ],
+              "custom_properties": {
+                "geometry_note": "ACT FBX baseline"
+              },
+              "data_name": "MorphAsset_Geometry",
+              "loops": [
+                0,
+                3,
+                2,
+                1,
+                4,
+                5,
+                6,
+                7,
+                0,
+                1,
+                5,
+                4,
+                1,
+                2,
+                6,
+                5,
+                2,
+                3,
+                7,
+                6,
+                3,
+                0,
+                4,
+                7
+              ],
+              "materials": [
+                "MorphMaterial"
+              ],
+              "polygons": [
+                {
+                  "material_index": 0,
+                  "use_smooth": true,
+                  "vertices": [
+                    0,
+                    3,
+                    2,
+                    1
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": true,
+                  "vertices": [
+                    4,
+                    5,
+                    6,
+                    7
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": true,
+                  "vertices": [
+                    0,
+                    1,
+                    5,
+                    4
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": true,
+                  "vertices": [
+                    1,
+                    2,
+                    6,
+                    5
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": true,
+                  "vertices": [
+                    2,
+                    3,
+                    7,
+                    6
+                  ]
+                },
+                {
+                  "material_index": 0,
+                  "use_smooth": true,
+                  "vertices": [
+                    3,
+                    0,
+                    4,
+                    7
+                  ]
+                }
+              ],
+              "shape_keys": {
+                "keys": [
+                  {
+                    "coordinates": [
+                      [
+                        -0.5,
+                        -0.5,
+                        -0.5
+                      ],
+                      [
+                        0.5,
+                        -0.5,
+                        -0.5
+                      ],
+                      [
+                        0.5,
+                        0.5,
+                        -0.5
+                      ],
+                      [
+                        -0.5,
+                        0.5,
+                        -0.5
+                      ],
+                      [
+                        -0.5,
+                        -0.5,
+                        0.5
+                      ],
+                      [
+                        0.5,
+                        -0.5,
+                        0.5
+                      ],
+                      [
+                        0.5,
+                        0.5,
+                        0.5
+                      ],
+                      [
+                        -0.5,
+                        0.5,
+                        0.5
+                      ]
+                    ],
+                    "interpolation": "KEY_LINEAR",
+                    "name": "Basis",
+                    "relative_key": "Basis",
+                    "value": 0.0
+                  },
+                  {
+                    "coordinates": [
+                      [
+                        -0.5,
+                        -0.5,
+                        -0.5
+                      ],
+                      [
+                        0.5,
+                        -0.5,
+                        -0.5
+                      ],
+                      [
+                        0.5,
+                        0.5,
+                        -0.5
+                      ],
+                      [
+                        -0.5,
+                        0.5,
+                        -0.5
+                      ],
+                      [
+                        -0.85,
+                        -0.5,
+                        0.5
+                      ],
+                      [
+                        0.85,
+                        -0.5,
+                        0.5
+                      ],
+                      [
+                        0.5,
+                        0.5,
+                        0.75
+                      ],
+                      [
+                        -0.5,
+                        0.5,
+                        0.75
+                      ]
+                    ],
+                    "interpolation": "KEY_LINEAR",
+                    "name": "Smile",
+                    "relative_key": "Basis",
+                    "value": 0.35
+                  }
+                ],
+                "use_relative": true
+              },
+              "uv_layers": [
+                {
+                  "active_render": true,
+                  "loops": [
+                    [
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      0.0
+                    ],
+                    [
+                      1.0,
+                      1.0
+                    ],
+                    [
+                      0.0,
+                      1.0
+                    ]
+                  ],
+                  "name": "UVMap"
+                }
+              ],
+              "vertex_weights": [
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                [],
+                []
+              ],
+              "vertices": [
+                [
+                  -0.5,
+                  -0.5,
+                  -0.5
+                ],
+                [
+                  0.5,
+                  -0.5,
+                  -0.5
+                ],
+                [
+                  0.5,
+                  0.5,
+                  -0.5
+                ],
+                [
+                  -0.5,
+                  0.5,
+                  -0.5
+                ],
+                [
+                  -0.5,
+                  -0.5,
+                  0.5
+                ],
+                [
+                  0.5,
+                  -0.5,
+                  0.5
+                ],
+                [
+                  0.5,
+                  0.5,
+                  0.5
+                ],
+                [
+                  -0.5,
+                  0.5,
+                  0.5
+                ]
+              ]
+            },
+            "modifiers": [],
+            "name": "MorphAsset",
+            "parent": null,
+            "parent_bone": "",
+            "parent_type": "OBJECT",
+            "type": "MESH"
+          }
+        ]
+      },
+      "status": "ok"
+    }
+  ],
+  "scene": "shape_keys",
+  "settings": {
+    "apply_loc": true,
+    "apply_rot": true,
+    "apply_rot_rotated": true,
+    "apply_scale": true,
+    "custom_export_forward_axis": "-Z",
+    "custom_export_path": true,
+    "custom_export_scale_value": 1.0,
+    "custom_export_up_axis": "Y",
+    "custom_fbx_name": "",
+    "delete_mats_before_export": false,
+    "export_add_leaf_bones": false,
+    "export_combine_meshes": false,
+    "export_custom_options": false,
+    "export_custom_props": true,
+    "export_format": "FBX",
+    "export_loose_edges": false,
+    "export_mode": "ALL",
+    "export_only_deform_bones": false,
+    "export_smoothing": "OFF",
+    "export_tangent_space": false,
+    "export_target_engine": "UNITY",
+    "export_vc_color_space": "LINEAR",
+    "set_custom_fbx_name": false,
+    "triangulate_before_export": false,
+    "use_collection_instance_offset": false,
+    "use_custom_export_axes": false,
+    "use_custom_export_scale": false
+  },
+  "source_snapshot": {
+    "actions": [],
+    "fps": 24,
+    "frame": 1,
+    "frame_end": 250,
+    "frame_start": 1,
+    "objects": [
+      {
+        "animation": null,
+        "custom_properties": {
+          "asset_role": "baseline",
+          "enabled": true,
+          "lod": 0
+        },
+        "matrix_local": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "matrix_parent_inverse": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "matrix_world": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "mesh": {
+          "custom_normals": null,
+          "custom_properties": {
+            "geometry_note": "ACT FBX baseline"
+          },
+          "data_name": "MorphAsset_Geometry",
+          "loops": [
+            0,
+            3,
+            2,
+            1,
+            4,
+            5,
+            6,
+            7,
+            0,
+            1,
+            5,
+            4,
+            1,
+            2,
+            6,
+            5,
+            2,
+            3,
+            7,
+            6,
+            3,
+            0,
+            4,
+            7
+          ],
+          "materials": [
+            "MorphMaterial"
+          ],
+          "polygons": [
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                0,
+                3,
+                2,
+                1
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                0,
+                1,
+                5,
+                4
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                1,
+                2,
+                6,
+                5
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                2,
+                3,
+                7,
+                6
+              ]
+            },
+            {
+              "material_index": 0,
+              "use_smooth": false,
+              "vertices": [
+                3,
+                0,
+                4,
+                7
+              ]
+            }
+          ],
+          "shape_keys": {
+            "keys": [
+              {
+                "coordinates": [
+                  [
+                    -0.5,
+                    -0.5,
+                    -0.5
+                  ],
+                  [
+                    0.5,
+                    -0.5,
+                    -0.5
+                  ],
+                  [
+                    0.5,
+                    0.5,
+                    -0.5
+                  ],
+                  [
+                    -0.5,
+                    0.5,
+                    -0.5
+                  ],
+                  [
+                    -0.5,
+                    -0.5,
+                    0.5
+                  ],
+                  [
+                    0.5,
+                    -0.5,
+                    0.5
+                  ],
+                  [
+                    0.5,
+                    0.5,
+                    0.5
+                  ],
+                  [
+                    -0.5,
+                    0.5,
+                    0.5
+                  ]
+                ],
+                "interpolation": "KEY_LINEAR",
+                "name": "Basis",
+                "relative_key": "Basis",
+                "value": 0.0
+              },
+              {
+                "coordinates": [
+                  [
+                    -0.5,
+                    -0.5,
+                    -0.5
+                  ],
+                  [
+                    0.5,
+                    -0.5,
+                    -0.5
+                  ],
+                  [
+                    0.5,
+                    0.5,
+                    -0.5
+                  ],
+                  [
+                    -0.5,
+                    0.5,
+                    -0.5
+                  ],
+                  [
+                    -0.85,
+                    -0.5,
+                    0.5
+                  ],
+                  [
+                    0.85,
+                    -0.5,
+                    0.5
+                  ],
+                  [
+                    0.5,
+                    0.5,
+                    0.75
+                  ],
+                  [
+                    -0.5,
+                    0.5,
+                    0.75
+                  ]
+                ],
+                "interpolation": "KEY_LINEAR",
+                "name": "Smile",
+                "relative_key": "Basis",
+                "value": 0.35
+              }
+            ],
+            "use_relative": true
+          },
+          "uv_layers": [
+            {
+              "active_render": true,
+              "loops": [
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  0.0
+                ],
+                [
+                  1.0,
+                  1.0
+                ],
+                [
+                  0.0,
+                  1.0
+                ]
+              ],
+              "name": "UVMap"
+            }
+          ],
+          "vertex_weights": [
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            [],
+            []
+          ],
+          "vertices": [
+            [
+              -0.5,
+              -0.5,
+              -0.5
+            ],
+            [
+              0.5,
+              -0.5,
+              -0.5
+            ],
+            [
+              0.5,
+              0.5,
+              -0.5
+            ],
+            [
+              -0.5,
+              0.5,
+              -0.5
+            ],
+            [
+              -0.5,
+              -0.5,
+              0.5
+            ],
+            [
+              0.5,
+              -0.5,
+              0.5
+            ],
+            [
+              0.5,
+              0.5,
+              0.5
+            ],
+            [
+              -0.5,
+              0.5,
+              0.5
+            ]
+          ]
+        },
+        "modifiers": [],
+        "name": "MorphAsset",
+        "parent": null,
+        "parent_bone": "",
+        "parent_type": "OBJECT",
+        "type": "MESH"
+      }
+    ]
+  },
+  "status": "ok"
+}

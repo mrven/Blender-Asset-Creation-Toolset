@@ -32,7 +32,7 @@ PASSED = 0
 TOTAL = 0
 
 
-def fake_export(path, name):
+def fake_export(path, name, **_):
 	objects = []
 	for obj in bpy.context.selected_objects:
 		world_x = []

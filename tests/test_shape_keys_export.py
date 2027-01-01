@@ -27,7 +27,7 @@ PASSED = 0
 TOTAL = 0
 
 
-def fake_export(path, name):
+def fake_export(path, name, **_):
 	CAPTURE[name] = [{
 		"name": obj.name,
 		"keys": [key.name for key in obj.data.shape_keys.key_blocks] if obj.data.shape_keys else [],

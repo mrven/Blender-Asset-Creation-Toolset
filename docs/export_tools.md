@@ -10,10 +10,21 @@ Batch Export Selected Objects to OBJ/FBX/GLTF for Unity, UE or Godot.
 
 <img src="./images/ui/export_tools_mode.png" width="300">
 
-* **By Parent** - Batch Objects by Parent (Each parent with children -> separate files)
+* **By Parent** - Batch Objects by Parent (Each parent with children -> separate files). Selecting only a parent automatically includes its supported descendants; the original selection is restored after export.
 * **All-to-One** - Export All Selected Object into One file
 * **One-to-One** - Export Each Object into Individual file
 * By Collection - Batch Objects by Collection
+
+### Export Full Hierarchy
+
+Available only in **By Parent** export mode. Disabled by default to preserve the existing child-only export behavior.
+
+* **Off:** selecting a parent exports that parent and its supported descendants. Selecting only a child does not include its parent or siblings.
+* **On:** selecting any hierarchy member exports from its top-level parent and includes the complete hierarchy, including parents, siblings and descendants.
+* Selecting members of the same hierarchy produces only one export. Members of separate hierarchies are exported as separate batches.
+* The original selection is restored after export.
+
+The default value can be set in **Preferences > Add-ons > ACT > Default Settings > Export Tools** (choose By Parent). Use **Copy Default Settings To Current Session** to apply it to the current scene. **Reset Preferences** restores the default value (off).
 
 ### Use Collection Instance Offset
 

@@ -1,0 +1,130 @@
+{
+  "auxiliary_file_count": 23,
+  "blender": {
+    "build_hash": "ab25eae04993",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "version": "4.5.2 LTS"
+  },
+  "case_count": 17,
+  "cases": [
+    {
+      "case_id": "all_unity_default",
+      "file_count": 1,
+      "path": "all_unity_default/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "all_unreal_default",
+      "file_count": 1,
+      "path": "all_unreal_default/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "all_unity_pre_rotated",
+      "file_count": 1,
+      "path": "all_unity_pre_rotated/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "all_combined_named",
+      "file_count": 1,
+      "path": "all_combined_named/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "individual_unity",
+      "file_count": 2,
+      "path": "individual_unity/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "individual_unreal_no_transforms",
+      "file_count": 2,
+      "path": "individual_unreal_no_transforms/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "parent_hierarchy_unity",
+      "file_count": 1,
+      "path": "parent_hierarchy_unity/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "parent_hierarchy_unreal_keep_location",
+      "file_count": 1,
+      "path": "parent_hierarchy_unreal_keep_location/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "collection_separate",
+      "file_count": 2,
+      "path": "collection_separate/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "collection_combined",
+      "file_count": 2,
+      "path": "collection_combined/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "collection_instance_offset",
+      "file_count": 2,
+      "path": "collection_instance_offset/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "collection_combined_offset",
+      "file_count": 2,
+      "path": "collection_combined_offset/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "custom_scale_axes",
+      "file_count": 1,
+      "path": "custom_scale_axes/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "custom_groups_disabled",
+      "file_count": 1,
+      "path": "custom_groups_disabled/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "modifiers_triangulated",
+      "file_count": 1,
+      "path": "modifiers_triangulated/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "modifiers_delete_materials",
+      "file_count": 1,
+      "path": "modifiers_delete_materials/case.json",
+      "status": "ok"
+    },
+    {
+      "case_id": "shape_keys_geometry",
+      "file_count": 1,
+      "path": "shape_keys_geometry/case.json",
+      "status": "ok"
+    }
+  ],
+  "comparison": "case.json semantic snapshots; export hashes and sizes are informational only",
+  "created_utc": "2027-01-01T18:10:48.355767+00:00",
+  "export_format": "OBJ",
+  "file_count": 23,
+  "format_version": 1,
+  "reference_version": "2027.1",
+  "source": {
+    "export_source_sha256": {
+      "act/common/props.py": "0f03309b57be21a21e06f176e31d01af961bb19b0d03ab407d6aead36e7c3d92",
+      "act/import_export/operators.py": "951b63222464fce834dac5235bdbc5008d76a1bd7c05a21c1f78b7e3517531f1",
+      "act/import_export/utils.py": "bb1995fa121487520e0fb329afacd5eefc55ae6d82dbdc36b254c9ece23f0e2a"
+    },
+    "reference_version": "2027.1",
+    "source_branch": "update-2027-2",
+    "source_commit": "a44c402783f2f84692fb89030374698540536c84"
+  },
+  "status": "ok"
+}

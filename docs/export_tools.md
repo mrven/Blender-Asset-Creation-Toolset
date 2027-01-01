@@ -65,3 +65,9 @@ This profile supports Objects with Linked Data, more accurate for rigs, animatio
 #### "Unity (Pre-Rotated)" Export Profile
 
 This algorithm rotate geometry for each object 90 degrees by X Axis for correct axes in Unity. This algorithm doesn't require additional actions in Unity, but has some limitations (doesn't support multi-users, animations, etc.).
+
+### Custom Properties and Transform Baking
+
+FBX custom properties are exported only when **Custom Export Options** is enabled and **Custom Props** is on. With Custom Export Options disabled, ACT matches Blender's default and excludes custom properties, avoiding unintended metadata and reducing export size and overhead.
+
+**Apply Rotation** and **Apply Scale** intentionally bake object transforms into exported geometry. This requires additional mesh processing and can make FBX export slower or files larger than Blender's default export, which leaves local transforms on the objects. This behavior is retained for consistent import transforms in the target engine.

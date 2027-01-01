@@ -12,6 +12,8 @@
 
 ### Fix
 
+* [Export Tools][FBX] Match Blender's default by excluding custom properties unless Custom Export Options and Custom Props are enabled. This avoids exporting unintended metadata and reduces FBX size and export overhead. (#43)
+
 ## ACT 2027.1.0
 
 ### New

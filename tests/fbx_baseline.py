@@ -778,22 +778,42 @@ def source_metadata():
     }
 
 
+def without_custom_properties(value):
+    if isinstance(value, dict):
+        return {
+            key: without_custom_properties(item)
+            for key, item in value.items() if key != "custom_properties"
+        }
+    if isinstance(value, list):
+        return [without_custom_properties(item) for item in value]
+    return value
+
+
 def semantic_case(case):
+    files = []
+    for item in case["files"]:
+        snapshot = item.get("snapshot")
+        # ACT 2027.2 aligns the default with Blender and excludes custom props
+        # unless Custom Export Options are enabled. Dedicated tests cover both
+        # paths, so older baselines compare only the unaffected asset data.
+        if not case["settings"].get("export_custom_options", False):
+            snapshot = without_custom_properties(snapshot)
+        files.append({
+            "path": item["path"],
+            "status": item["status"],
+            "snapshot": snapshot,
+            "auxiliary_files": [{
+                "path": auxiliary["path"],
+                "text": auxiliary.get("text"),
+            } for auxiliary in item.get("auxiliary_files", [])],
+        })
     return {
         "case_id": case["case_id"],
         "scene": case["scene"],
         "settings": case["settings"],
         "status": case["status"],
         "source_snapshot": case.get("source_snapshot"),
-        "files": [{
-            "path": item["path"],
-            "status": item["status"],
-            "snapshot": item.get("snapshot"),
-            "auxiliary_files": [{
-                "path": auxiliary["path"],
-                "text": auxiliary.get("text"),
-            } for auxiliary in item.get("auxiliary_files", [])],
-        } for item in case["files"]],
+        "files": files,
     }
 
 

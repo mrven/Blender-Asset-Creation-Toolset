@@ -2,6 +2,10 @@
 
 ## ACT 2027.1.0
 
+### New
+
+* [Export Tools] Add optional Use Collection Instance Offset in By Collection mode for exports relative to the collection reference point. Supports combined and separate meshes; disabled by default. (PR #57 by @OleksGubanov)
+
 ### Fix
 
 * Fixed add-on module reloading to follow Blender's recommended script reload workflow.

@@ -17,7 +17,7 @@ def show_message_box(message="", title="Message Box", icon="INFO"):
 
 # Prefilter Export Name
 def prefilter_export_name(name):
-	result = re.sub("[#%&{}<>\\\*?/'\":`|]", "_", name)
+	result = re.sub(r"[#%&{}<>\\*?/'\":`|]", "_", name)
 
 	return result
 

@@ -5,8 +5,8 @@
 **ACT** is Many Tools for Game Asset Creation (Batch Export FBXs/GLTF for Unity/UE/Godot, Origin Aligment Tool, Renaming, UV Tools, Low-Poly Art workflow tools, etc.) for Blender.
 
 ## ***Download latest version:***
-* ***[(2025.2) Blender 4.2+ (from Blender Extensions)](https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/)***
-* ***[(2025.2) Blender 3.0++ (even 5.0+)](https://github.com/mrven/Blender-Asset-Creation-Toolset/raw/master/release/act_2025_2_1.zip)***
+* ***[(2027.1) Blender 4.2+ (from Blender Extensions)](https://extensions.blender.org/add-ons/act-game-asset-creation-toolset/)***
+* ***[(2027.1) Blender 3.6+](https://github.com/mrven/Blender-Asset-Creation-Toolset/raw/master/release/act_2027_1.zip)***
 * ***[(3.1.5) Blender 2.9+](https://github.com/mrven/Blender-Asset-Creation-Toolset/raw/master/release/Asset_Creation_Toolset_3_1_5_290.zip)***
 * ***[(3.1.2) Blender 2.83+](https://github.com/mrven/Blender-Asset-Creation-Toolset/raw/master/release/Asset_Creation_Toolset_3_1_2_283.zip)***
 * ***[(2.4.1) Blender 2.79](https://github.com/mrven/Blender-Asset-Creation-Toolset/raw/master/release/Asset_Creation_Toolset_2_4_1_279.zip)***
@@ -15,40 +15,26 @@ If you want to support me you can buy this addon:
 * ***[Superhive](https://superhivemarket.com/products/act)***
 * ***[Gumroad](https://mrven.gumroad.com/l/hPXIh)***
 
-## What's new in ACT 2025?
+## What's new in ACT 2027.1?
 
 #### New
 
-* Unified Zip for Blender 3.0 - 5.0 and higher
-* Default Settings in Preferences for addon properties
-* Added Export Axes Tooltips for Unity/Unreal Target Engine
-* Added Support panel
-* Add/Remove LOD to Name
-* Assign Seams from UV
-* Export Tool: Custom Scale and Axes for FBX/OBJs
-* Cleanup Duplicated Materials
-* Select Objects with Negative Scale
-* Cleanup Empties
-* Dissolve Checker Loops
-* Collapse Checker Edges
-
-#### Changed
-
-* Export Tools: Scale for models in Unity is 1 for Unity FBX
-* Export Tools: Rename Unity (Legacy) Target to Unity (Pre-Rotated)
-* Export Tools: Export modes is reordered
-* Rename UV: Set Default name for UV when "Name" Field is empty
+* Export Tools: optional Collection Instance Offset support for By Collection export, contributed by @OleksGubanov
 
 #### Fix
 
-* Palette Bake: Error for Palette baking
-* Export Tools: "Open Folder" button on MacOS 
-* Weight Paint: Brush invert for Mix blend
-* Preferences: Geometry panel category change is not working
-* Addon error for Cycles panel register/unregister
-* Clear Custom Normals apply on meshes with custom normal data only
+* Export Tools: preserve shape keys during export, including meshes with shared data
+* Geometry Tools: support the Blender 5.1+ selection API in checker tools
+* Material Tools: support the Material API changes in Blender 4.3–4.4
+* Fixed add-on module reloading and restoring saved preferences
+* Fixed custom palette save path and opening the last palette output directory
+* Fixed custom Forward/Up export axis selection
+* Fixed Origin Align for empty mesh objects
+* Fixed Cleanup Empties when all selected objects are deleted
+* Fixed texture selection for missing materials, node trees, or images
+* Fixed Merge Bones when an Armature modifier has no target object
 
-[See full CHANGELOG](CHANGELOG.md#act-202520)
+[See full CHANGELOG](CHANGELOG.md#act-202710)
 
 ## Documentation
 

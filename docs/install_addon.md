@@ -21,7 +21,7 @@ You can install ACT by two ways:
 
 <img src="./images/ui/install_panel.png" width="400">
 
-## How to install from GitHub (Blender 3.0+)
+## How to install from GitHub (Blender 3.6+)
 
 1. Download **ACT zip-file** from [README.md](../README.md#download-latest-version) for your Blender version.
 

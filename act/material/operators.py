@@ -591,7 +591,7 @@ class CreatePalette(bpy.types.Operator):
 			# Alpha Clip
 			palette_mat.blend_method = "CLIP"
 
-			if version < (4, 5, 0):
+			if version < (4, 3, 0):
 				palette_mat.shadow_method = "CLIP"
 
 		# Delete temp materials and cleanup

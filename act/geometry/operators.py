@@ -3,6 +3,17 @@ from datetime import datetime
 
 from ..common import utils as common_utils
 
+
+def _loop_multi_select(ring):
+	if bpy.app.version >= (5, 1, 0):
+		if ring:
+			bpy.ops.mesh.select_edge_ring_multi()
+		else:
+			bpy.ops.mesh.select_edge_loop_multi()
+	else:
+		bpy.ops.mesh.loop_multi_select(ring=ring)
+
+
 class DissolveCheckerLoops(bpy.types.Operator):
 	bl_idname = "object.act_dissolve_checker_loops"
 	bl_label = "Dissolve Checker Loops"
@@ -34,9 +45,9 @@ class DissolveCheckerLoops(bpy.types.Operator):
 								   "ERROR")
 			return {"CANCELLED"}
 
-		bpy.ops.mesh.loop_multi_select(ring=True)
+		_loop_multi_select(ring=True)
 		bpy.ops.mesh.select_nth(offset=1)
-		bpy.ops.mesh.loop_multi_select(ring=False)
+		_loop_multi_select(ring=False)
 		bpy.ops.mesh.dissolve_mode(use_verts=True)
 
 		common_utils.print_execution_time("Dissolve Checker Loops", start_time)
@@ -74,7 +85,7 @@ class CollapseCheckerEdges(bpy.types.Operator):
 								   "ERROR")
 			return {"CANCELLED"}
 
-		bpy.ops.mesh.loop_multi_select(ring=False)
+		_loop_multi_select(ring=False)
 		bpy.ops.mesh.select_nth(offset=1)
 		bpy.ops.mesh.merge(type="COLLAPSE")
 

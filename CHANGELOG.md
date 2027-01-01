@@ -17,6 +17,8 @@
 * Fixed texture selection menu for missing active material, node tree, or image.
 * Fixed Merge Bones when an Armature modifier has no target object.
 * Preserved shape keys during export, including meshes with shared data, by avoiding destructive mesh conversion. (#52)
+* Updated Dissolve Checker Loops and Collapse Checker Edges for the Blender 5.1+ selection API. (#58)
+* Fixed palette Alpha Clip setup in Blender 4.3–4.4 after the removal of Material.shadow_method. (#58)
 
 ## ACT 2025.2.1
 

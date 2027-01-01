@@ -127,7 +127,11 @@ class ACTExport(bpy.types.Operator):
 					obj.modifiers.remove(modifier)
 
 			# Apply modifiers (except Armature) and convert to mesh
-			if obj.type == "MESH" and obj.data.users < 2 and not obj.data.shape_keys:
+			if obj.type == "MESH" and obj.data.shape_keys:
+				# Mesh conversion discards shape keys, and Blender cannot apply
+				# modifiers to meshes with shape keys. Leave both for the exporter.
+				pass
+			elif obj.type == "MESH" and obj.data.users < 2:
 				for modifier in obj.modifiers:
 					if modifier.type == "ARMATURE":
 						continue

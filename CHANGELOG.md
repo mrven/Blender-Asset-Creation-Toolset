@@ -16,6 +16,7 @@
 * Fixed Cleanup Empties when all selected objects are deleted.
 * Fixed texture selection menu for missing active material, node tree, or image.
 * Fixed Merge Bones when an Armature modifier has no target object.
+* Preserved shape keys during export, including meshes with shared data, by avoiding destructive mesh conversion. (#52)
 
 ## ACT 2025.2.1
 

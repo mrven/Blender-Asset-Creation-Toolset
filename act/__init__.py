@@ -30,6 +30,9 @@ from .rename import utils as rename_utils, operators as rename_operators, ui as 
 from .uv import utils as uv_utils, operators as uv_operators, ui as uv_ui
 from .geometry import operators as geometry_operators, ui as geometry_ui
 from .import_export import (
+	pipeline as import_export_pipeline,
+	presets as import_export_presets,
+	steps as import_export_steps,
 	utils as import_export_utils,
 	operators as import_export_operators,
 	ui as import_export_ui,
@@ -56,6 +59,9 @@ _reload_modules = (
 	uv_ui,
 	geometry_operators,
 	geometry_ui,
+	import_export_pipeline,
+	import_export_presets,
+	import_export_steps,
 	import_export_utils,
 	import_export_operators,
 	import_export_ui,

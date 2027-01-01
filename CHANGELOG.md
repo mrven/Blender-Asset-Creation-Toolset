@@ -1,5 +1,18 @@
 # ACT: Game Asset Creation Toolset Changelog
 
+## ACT 2027.1.0
+
+### Fix
+
+* Fixed add-on module reloading to follow Blender's recommended script reload workflow.
+* Restored saved add-on preferences correctly after reloading scripts.
+* Fixed custom palette save path and opening the last palette output directory.
+* Fixed custom Forward/Up export axis selection.
+* Fixed Origin Align for empty mesh objects.
+* Fixed Cleanup Empties when all selected objects are deleted.
+* Fixed texture selection menu for missing active material, node tree, or image.
+* Fixed Merge Bones when an Armature modifier has no target object.
+
 ## ACT 2025.2.1
 
 ### Fix

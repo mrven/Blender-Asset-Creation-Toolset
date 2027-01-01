@@ -1,5 +1,26 @@
 # ACT: Game Asset Creation Toolset Changelog
 
+## ACT 2027.1.0
+
+### New
+
+* [Export Tools] Add optional Use Collection Instance Offset in By Collection mode for exports relative to the collection reference point. Supports combined and separate meshes; disabled by default. (PR #57 by @OleksGubanov)
+
+### Fix
+
+* Fixed add-on module reloading to follow Blender's recommended script reload workflow.
+* Restored saved add-on preferences correctly after reloading scripts.
+* Fixed custom palette save path and opening the last palette output directory.
+* Fixed custom Forward/Up export axis selection.
+* Fixed Origin Align for empty mesh objects.
+* Fixed Cleanup Empties when all selected objects are deleted.
+* Fixed texture selection menu for missing active material, node tree, or image.
+* Fixed Merge Bones when an Armature modifier has no target object.
+* Preserved shape keys during export, including meshes with shared data, by avoiding destructive mesh conversion. (#52)
+* Updated Dissolve Checker Loops and Collapse Checker Edges for the Blender 5.1+ selection API. (#58)
+* Fixed palette Alpha Clip setup in Blender 4.3–4.4 after the removal of Material.shadow_method. (#58)
+* Fixed an invalid escape sequence warning in export name cleanup on newer Python versions.
+
 ## ACT 2025.2.1
 
 ### Fix

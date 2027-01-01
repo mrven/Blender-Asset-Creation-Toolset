@@ -3,6 +3,7 @@ import os
 import subprocess
 import math
 import sys
+import traceback
 from datetime import datetime
 
 from ..common import utils as common_utils
@@ -70,6 +71,8 @@ class ACTExport(bpy.types.Operator):
 		except Exception as err:
 			if not use_offset:
 				raise
+			# Keep the original traceback for diagnostics before undoing the scene.
+			traceback.print_exc()
 			# Restore the original scene using ACT's existing undo mechanism.
 			bpy.ops.ed.undo_push(message="")
 			bpy.ops.ed.undo()

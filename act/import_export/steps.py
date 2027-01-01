@@ -14,6 +14,14 @@ from .pipeline import ExportPipeline, ExportStep
 from .presets import default_preset
 
 
+def export_named(context, prefilter_name):
+	"""Sanitize a legacy export name and invoke the selected format exporter."""
+	name = common_utils.prefilter_export_name(prefilter_name)
+	if name != prefilter_name:
+		context.incorrect_names.append(prefilter_name)
+	return utils.export_model(context.request.path, name, settings=context.settings)
+
+
 class PrepareObjectsStep(ExportStep):
 	"""Make data export-safe, prepare modifiers and apply engine transforms."""
 
@@ -148,10 +156,7 @@ class ExportAllStep(ExportStep):
 			current_selected_obj = context.selected_objects
 
 		prefilter_name = act.custom_fbx_name if act.set_custom_fbx_name else context.request.active_name
-		name = common_utils.prefilter_export_name(prefilter_name)
-		if name != prefilter_name:
-			context.incorrect_names.append(prefilter_name)
-		utils.export_model(context.request.path, name)
+		export_named(context, prefilter_name)
 
 
 class ExportParentStep(ExportStep):
@@ -195,12 +200,8 @@ class ExportParentStep(ExportStep):
 				obj.location = (0, 0, 0)
 
 			prefilter_name = current_parent.name
-			name = common_utils.prefilter_export_name(prefilter_name)
 			bpy.ops.object.select_grouped(extend=True, type="CHILDREN_RECURSIVE")
-			if name != prefilter_name:
-				context.incorrect_names.append(prefilter_name)
-
-			utils.export_model(context.request.path, name)
+			export_named(context, prefilter_name)
 			if act.apply_loc:
 				obj.location = object_loc
 
@@ -272,16 +273,17 @@ class ExportCollectionStep(ExportStep):
 			if act.export_combine_meshes and set_active_mesh:
 				self._combine_collection(collection_name, origin_loc, blender_context, act)
 
-			name = common_utils.prefilter_export_name(collection_name)
-			if name != collection_name:
-				context.incorrect_names.append(collection_name)
-
 			if act.use_collection_instance_offset and origin_loc.length_squared:
-				utils.export_model_with_offset(blender_context, context.request.path, name, origin_loc)
+				name = common_utils.prefilter_export_name(collection_name)
+				if name != collection_name:
+					context.incorrect_names.append(collection_name)
+				utils.export_model_with_offset(
+					blender_context, context.request.path, name, origin_loc, settings=context.settings,
+				)
 			else:
-				result = utils.export_model(context.request.path, name)
+				result = export_named(context, collection_name)
 				if act.use_collection_instance_offset and "FINISHED" not in result:
-					raise RuntimeError(f"Exporter cancelled for {name}")
+					raise RuntimeError(f"Exporter cancelled for {common_utils.prefilter_export_name(collection_name)}")
 
 		bpy.ops.object.select_all(action="DESELECT")
 

@@ -1,7 +1,7 @@
 import bpy
 
 
-def export_model_with_offset(context, path, name, offset):
+def export_model_with_offset(context, path, name, offset, settings=None):
 	"""Translate selected objects in world space only for this export."""
 	objects = list(context.selected_objects)
 	selected = set(objects)
@@ -41,7 +41,7 @@ def export_model_with_offset(context, path, name, offset):
 			if any(abs(obj.matrix_world[i][j] - expected[i][j]) > 1e-4
 			       for i in range(4) for j in range(4)):
 				raise RuntimeError(f"Cannot apply Collection Instance Offset to {obj.name}")
-		if "FINISHED" not in export_model(path, name):
+		if "FINISHED" not in export_model(path, name, settings=settings):
 			raise RuntimeError(f"Exporter cancelled for {name}")
 	finally:
 		for obj, location in locations.items():
@@ -49,21 +49,18 @@ def export_model_with_offset(context, path, name, offset):
 		context.view_layer.update()
 
 # Export Model
-def export_model(path, name):
-	act = bpy.context.scene.act
-
-	if act.export_format == "FBX":
-		return export_fbx(path, name)
-
-	if act.export_format == "OBJ":
-		return export_obj(path, name)
-
-	if act.export_format == "GLTF":
-		return export_gltf(path, name)
+def export_model(path, name, settings=None):
+	act = settings or bpy.context.scene.act
+	exporters = {
+		"FBX": export_fbx,
+		"OBJ": export_obj,
+		"GLTF": export_gltf,
+	}
+	return exporters[act.export_format](path, name, act)
 
 
-def export_fbx(path, name):
-	act = bpy.context.scene.act
+def export_fbx(path, name, settings=None):
+	act = settings or bpy.context.scene.act
 
 	# Defaults for UNITY_PRE_ROTATED
 	export_fbx_params = dict(filepath=str(path + name + ".fbx"),
@@ -116,9 +113,9 @@ def export_fbx(path, name):
 	return bpy.ops.export_scene.fbx(**export_params)
 
 
-def export_obj(path, name):
+def export_obj(path, name, settings=None):
 	version = bpy.app.version
-	act = bpy.context.scene.act
+	act = settings or bpy.context.scene.act
 
 	if version >= (4, 0, 0):
 		export_obj_params = dict(filepath=str(path + name + ".obj"),
@@ -188,8 +185,8 @@ def export_obj(path, name):
 		return bpy.ops.export_scene.obj(**export_params)
 
 
-def export_gltf(path, name):
-	act = bpy.context.scene.act
+def export_gltf(path, name, settings=None):
+	act = settings or bpy.context.scene.act
 
 	export_gltf_params = dict(filepath=str(path + name + ".glb"),
 							  check_existing=False,

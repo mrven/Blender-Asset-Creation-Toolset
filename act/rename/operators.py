@@ -150,12 +150,19 @@ class RenameBones(bpy.types.Operator):
 
 	Value: bpy.props.StringProperty()
 
+	@classmethod
+	def poll(cls, context):
+		return context.mode == "EDIT_ARMATURE" and context.object is not None and context.object.type == "ARMATURE"
+
 	def execute(self, context):
 		start_time = datetime.now()
-		selected_bones = context.selected_bones
+		# Do not retain EditBone RNA references while names are being rebuilt.
+		# Cache stable datablock names instead, including every rig in multi-object edit mode.
+		selected_bones = [(bone.id_data.name, bone.name) for bone in context.selected_bones]
 
-		for x in selected_bones:
-			x.name = x.name + self.Value
+		for armature_name, bone_name in selected_bones:
+			bone = bpy.data.armatures[armature_name].edit_bones[bone_name]
+			bone.name = bone_name + self.Value
 
 		common_utils.print_execution_time("Rename Bones", start_time)
 		return {"FINISHED"}

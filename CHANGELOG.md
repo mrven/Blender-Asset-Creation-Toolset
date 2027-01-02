@@ -14,6 +14,7 @@
 ### Fix
 
 * [Export Tools][FBX] Match Blender's default by excluding custom properties unless Custom Export Options and Custom Props are enabled. This avoids exporting unintended metadata and reduces FBX size and export overhead. (#43)
+* [Other Tools] Avoid retaining EditBone RNA references during batch suffix renaming by resolving each selected bone through stable armature and bone names. (#56)
 
 ## ACT 2027.1.0
 

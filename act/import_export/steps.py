@@ -22,6 +22,14 @@ def export_named(context, prefilter_name):
 	return utils.export_model(context.request.path, name, settings=context.settings)
 
 
+def select_children_recursive(obj, extend=True):
+	"""Select descendants without select_grouped's context-dependent poll."""
+	if not extend:
+		bpy.ops.object.select_all(action="DESELECT")
+	for child in obj.children_recursive:
+		child.select_set(True)
+
+
 class ExpandParentSelectionStep(ExportStep):
 	"""Include supported descendants before preparing a parent hierarchy."""
 
@@ -131,7 +139,7 @@ class PrepareObjectsStep(ExportStep):
 			return
 
 		child_rotated = False
-		bpy.ops.object.select_grouped(extend=True, type="CHILDREN_RECURSIVE")
+		select_children_recursive(obj)
 		for selected in context.selected_objects:
 			if abs(selected.rotation_euler.x) + abs(selected.rotation_euler.y) + abs(selected.rotation_euler.z) > 0.017:
 				child_rotated = True
@@ -152,7 +160,7 @@ class PrepareObjectsStep(ExportStep):
 		):
 			bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)
 			bpy.ops.transform.rotate(**rotate_params)
-			bpy.ops.object.select_grouped(extend=True, type="CHILDREN_RECURSIVE")
+			select_children_recursive(obj)
 			bpy.ops.object.transform_apply(location=False, rotation=True, scale=False)
 			bpy.ops.object.select_all(action="DESELECT")
 			obj.select_set(True)
@@ -231,14 +239,14 @@ class ExportParentStep(ExportStep):
 				obj.location = (0, 0, 0)
 
 			prefilter_name = current_parent.name
-			bpy.ops.object.select_grouped(extend=True, type="CHILDREN_RECURSIVE")
+			select_children_recursive(obj)
 			export_named(context, prefilter_name)
 			if act.apply_loc:
 				obj.location = object_loc
 
 	def _combine_hierarchy(self, obj, context):
 		if obj.type == "MESH":
-			bpy.ops.object.select_grouped(extend=True, type="CHILDREN_RECURSIVE")
+			select_children_recursive(obj)
 			bpy.ops.object.join()
 			selected_objects_for_cleanup = context.selected_objects
 			for selected in selected_objects_for_cleanup:
@@ -249,7 +257,7 @@ class ExportParentStep(ExportStep):
 		current_active = context.view_layer.objects.active
 		parent_loc = current_active.location.copy()
 		parent_name = current_active.name
-		bpy.ops.object.select_grouped(extend=False, type="CHILDREN_RECURSIVE")
+		select_children_recursive(obj, extend=False)
 		group_selected_objects = context.selected_objects
 		for selected in group_selected_objects:
 			if selected.type == "MESH":
